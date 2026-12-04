@@ -574,7 +574,32 @@ def ask_assistant(request):
             status=status.HTTP_400_BAD_REQUEST,
         )
 
-    # Check if AI access is disabled for this organization
+    # Check if AI access is disabled globally or for this organization
+    from core.features import get_global_feature_flags
+    global_ai_enabled, _ = get_global_feature_flags()
+    if not global_ai_enabled:
+        AIRun.objects.create(
+            organization=org,
+            user=request.user,
+            session_id=str(request.data.get("session_id", uuid.uuid4())),
+            task_type=AIRun.TaskType.FINANCE_QUERY,
+            provider="none",
+            model_identifier="none",
+            status=AIRun.Status.PERMISSION_DENIED,
+            tool_calls=[],
+            prompt_tokens=0,
+            completion_tokens=0,
+            error_category="global_ai_disabled",
+        )
+        return Response(
+            {
+                "error": "AI Assistant is currently disabled globally by the platform administrator.",
+                "error_type": "service_unavailable",
+                "request_id": request_id,
+            },
+            status=status.HTTP_503_SERVICE_UNAVAILABLE,
+        )
+
     if getattr(org, "ai_disabled", False):
         AIRun.objects.create(
             organization=org,

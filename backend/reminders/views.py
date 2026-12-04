@@ -9,6 +9,7 @@ from core.models import AuditLog
 from core.permissions import HasOrganizationAccess, FINANCE_ROLES
 
 from .models import ReminderTemplate, ReminderPolicy, ReminderJob, ReminderSchedule, ReminderStep
+from .permissions import HasRemindersAccess
 from .serializers import (
     ReminderTemplateSerializer, ReminderPolicySerializer, ReminderJobSerializer,
 )
@@ -20,7 +21,7 @@ from .schedule_serializers import (
 
 class ReminderTemplateViewSet(viewsets.ModelViewSet):
     serializer_class = ReminderTemplateSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     http_method_names = ["get", "post", "put", "patch", "head", "options"]
 
     def get_queryset(self):
@@ -54,7 +55,7 @@ class ReminderTemplateViewSet(viewsets.ModelViewSet):
 
 class ReminderPolicyViewSet(viewsets.ModelViewSet):
     serializer_class = ReminderPolicySerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     http_method_names = ["get", "post", "put", "patch", "head", "options"]
 
     def get_queryset(self):
@@ -124,7 +125,7 @@ class ReminderPolicyViewSet(viewsets.ModelViewSet):
 
 class ReminderJobViewSet(viewsets.ReadOnlyModelViewSet):
     serializer_class = ReminderJobSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     filterset_fields = {"status": ["exact"], "invoice": ["exact"], "policy": ["exact"]}
     ordering_fields = ["scheduled_date", "created_at"]
 
@@ -214,7 +215,7 @@ class ReminderJobViewSet(viewsets.ReadOnlyModelViewSet):
 
 class ReminderScheduleViewSet(viewsets.ModelViewSet):
     serializer_class = ReminderScheduleSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     http_method_names = ["get", "post", "put", "patch", "head", "options", "delete"]
 
     def get_queryset(self):
@@ -258,7 +259,7 @@ class ReminderScheduleViewSet(viewsets.ModelViewSet):
 
 class ReminderStepViewSet(viewsets.ModelViewSet):
     serializer_class = ReminderStepSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     http_method_names = ["get", "post", "put", "patch", "head", "options", "delete"]
 
     def get_queryset(self):
@@ -352,7 +353,7 @@ class EnhancedReminderJobViewSet(viewsets.ReadOnlyModelViewSet):
     Use ?include_preview=true to get email HTML in responses.
     """
     serializer_class = EnhancedReminderJobSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     filterset_fields = {
         "status": ["exact", "in"],
         "invoice": ["exact"],

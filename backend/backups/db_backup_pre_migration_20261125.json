@@ -1,0 +1,4268 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$waFBdmgeCHkUBhaK1bVx6v$X0HHZOKHy3kHcIFuZUIZ5fWKLjbiPODX3EwCb/IRbnk=",
+    "last_login": "2026-11-25T07:32:46.289Z",
+    "is_superuser": false,
+    "username": "ankitamohanty020@gmail.com",
+    "first_name": "Ankita",
+    "last_name": "Mohanty",
+    "email": "ankitamohanty020@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-12T09:57:32.208Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$FY97zIjVEUqDwtxVqXfmdU$5fyfcGBbwAd3qdc2rEd/Esy7AP99p9IOmaBuqHvmhlY=",
+    "last_login": "2026-11-21T10:22:23.460Z",
+    "is_superuser": false,
+    "username": "rahul@acme.com",
+    "first_name": "Rahul",
+    "last_name": "Sharma",
+    "email": "rahul@acme.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-13T08:03:22.561Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$AectrwN62tWDvPdmcNdoPG$NkDXI+t9gslODcebZ5pE7/L20pPPkVf5PR2CckCehNw=",
+    "last_login": "2026-11-13T10:26:55.921Z",
+    "is_superuser": false,
+    "username": "ankitamohanty45@gmail.com",
+    "first_name": "Ankita",
+    "last_name": "Mohanty",
+    "email": "ankitamohanty45@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-13T10:26:53.900Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Dv9k4sN96A23AQE4HC1qdL$XGpa+sBGtUERRQy2ZmRqTamojVqaBXCOd8lJlCWLlRI=",
+    "last_login": "2026-11-16T05:38:51.157Z",
+    "is_superuser": false,
+    "username": "ankitamohanty024@gmail.com",
+    "first_name": "ritu",
+    "last_name": "",
+    "email": "ankitamohanty024@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-16T05:38:50.421Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$6HY4TQxw4otHvVOOaUGDGH$Jm7ZfDXiugQZ9h3QO7hQHiq/10ivQFyRZamZfmYSVDg=",
+    "last_login": "2026-11-16T07:32:55.874Z",
+    "is_superuser": false,
+    "username": "ankitamohanty@gmail.com",
+    "first_name": "ipsita",
+    "last_name": "",
+    "email": "ankitamohanty@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-16T07:32:54.970Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$FakyAoyjlfAG1FOXYHMsCT$PEhP3vaR4fESQ7E1PzOPxVf+NIiGoPRY6sn6hkL0t6A=",
+    "last_login": "2026-11-20T03:01:01.010Z",
+    "is_superuser": false,
+    "username": "admin@finpilot.ai",
+    "first_name": "Platform",
+    "last_name": "Admin",
+    "email": "admin@finpilot.ai",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-18T09:53:34.687Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$CDdXwiMcsrF5pBAKp9HTAM$RhC4NfP1QDB9XQC6w6VmqbSeW6Z+tjrUXWaPXB7lF6Q=",
+    "last_login": "2026-11-19T08:02:33.618Z",
+    "is_superuser": false,
+    "username": "ankitabiswal@gmail.com",
+    "first_name": "Ankita",
+    "last_name": "Biswal",
+    "email": "ankitabiswal@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-19T08:02:31.633Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Xcueu7zYrTdHjpnAOB0fYe$KCDKJgIjaU5l1MPJdlyGjglupRRicFWbRt0ebd5y7B8=",
+    "last_login": "2026-11-19T08:04:47.584Z",
+    "is_superuser": false,
+    "username": "sitalnayak@gmail.com",
+    "first_name": "sital",
+    "last_name": "nayak",
+    "email": "sitalnayak@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-19T08:04:45.222Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$g0migp5ordrPCxTQUF4Kvx$NuASlSulcv1OO2bQ5JePQraEMhjPtTNGY9Xe/VIEY34=",
+    "last_login": "2026-11-19T08:10:54.504Z",
+    "is_superuser": false,
+    "username": "ipsitasahu@gmail.com",
+    "first_name": "ipsita",
+    "last_name": "sahu",
+    "email": "ipsitasahu@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-19T08:10:52.464Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$qg9wAISv1KWaEJnbPHxOwM$+XlovPpVCziIo6VC2GOgIlK48KGhZ3BLMuk7fBkywsA=",
+    "last_login": "2026-11-19T09:46:01.190Z",
+    "is_superuser": false,
+    "username": "ankitamohanty0202323@gmail.com",
+    "first_name": "Ankita",
+    "last_name": "Mohanty",
+    "email": "ankitamohanty0202323@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-19T09:45:59.023Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$uDXFcmXJuqRrFGOsgbTJQn$WvgmcwrmjiZ3EyisBhMMuv/2XhU4dgqRfv+4nK5R0xI=",
+    "last_login": "2026-11-25T05:26:28.800Z",
+    "is_superuser": true,
+    "username": "superadmin@finpilot.ai",
+    "first_name": "Super",
+    "last_name": "Admin",
+    "email": "superadmin@finpilot.ai",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-19T09:55:52.763Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$FrSP8gIqEVnVCimI1qvljX$JS84c6meOZ5US9de4fkYjOFxNjMqGoSogDMlKkhOPBE=",
+    "last_login": "2026-11-19T11:52:07.180Z",
+    "is_superuser": false,
+    "username": "mishra@gmail.com",
+    "first_name": "Ankita",
+    "last_name": "mishra",
+    "email": "mishra@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-19T11:52:05.639Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$M9WGtZ9MTP3XjOvAu2JGUn$gBSuDx3OSV1SpP8YnMNYFnLdTyiID/+NqXUyxC3x/B8=",
+    "last_login": "2026-11-21T10:24:38.610Z",
+    "is_superuser": false,
+    "username": "rituparna@gmail.com",
+    "first_name": "Ankita",
+    "last_name": "Mohanty",
+    "email": "rituparna@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-20T06:18:33.262Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$SMFHlIpyY2cMOKy1liVodU$/oTAN6jPzOunrOXKNwyPrjHvppYTvPGG5HFxghIED0c=",
+    "last_login": "2026-11-20T09:26:17.608Z",
+    "is_superuser": false,
+    "username": "arjit0202323@gmail.com",
+    "first_name": "Arijit",
+    "last_name": "sahani",
+    "email": "arjit0202323@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-20T09:26:17.027Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$xyUFfat1gSN66SZrYl3F1w$x1rJctfpCbmrjTbPbHZRa5hNCaXlqf5IBOooPfKzJuU=",
+    "last_login": "2026-11-25T07:10:13.319Z",
+    "is_superuser": false,
+    "username": "gorav0202323@gmail.com",
+    "first_name": "Gorav",
+    "last_name": "Roy",
+    "email": "gorav0202323@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-21T06:59:33.930Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "02kyo57149a7unti3o58731mx9erw5fm",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEMjzC6dO83EBgGqRpISrtq_Hdt0oVu7znnbiLEdalhHTyHKYuLAC1Ov2OK9OS2k_yI7d4l9bbMU5K7Ig865K1nfl0P9--gxlG_tfURuCAUF8GD1p5dsRnAMwNitsoTGVUMe0VMkJCc1tkgWTRn61C8PwAFN6Y:1xU0h6:4X2xsRwqbLSeL7YASQcbyIb2qGpBraku3jp74hwNiRc",
+    "expire_date": "2026-11-19T12:22:48.290Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "3ddcnq2ykgbyl3eln5ofs608pec6o303",
+  "fields": {
+    "session_data": ".eJxVjDkOwjAURO_iGlne4oWSPmewvj02DqBEylIh7k4ipYBy5r2ZN4u0rS1uS5njAHZlil1-u0T5WcYD4EHjfeJ5Gtd5SPxQ-EkX3k8or9vp_h00Wtq-lgFeZ2-lN5WcCQmyWqv1nkSBzkAQQYVks4Cr8Mk4Up1BNeg8VcE-X-TkOEU:1xTC2X:n3JTQj1AYdD_danL8-RAOBuaWHgRBrT9-zLatEcdzxQ",
+    "expire_date": "2026-11-17T06:17:33.476Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "3q2hn89zh7u9fn0u0cbhunat23noti1t",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUEx1:5SMhIE0qJo0TCloMoJuBo3Lcia6wR5RYa41ISI6QR2c",
+    "expire_date": "2026-11-20T03:36:11.696Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "415i73rtn6r5gf7aygln9ouihb451x35",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xVMg5:SZrTzjsTiSRPtMvP36bGGte0uFj9NIXfyjMZGuWfncU",
+    "expire_date": "2026-11-23T06:03:21.737Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "5aj9exgh8z4v050kgxusp7vohpgs9l8t",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xVNby:Q45ds1CvsY0iq1yALWcevGTUZEcZXhOCaN8492GnuUg",
+    "expire_date": "2026-11-23T07:03:10.842Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "6hobje2pfq1nowjqgawdxby2twfk9pdq",
+  "fields": {
+    "session_data": ".eJxVjDkOwjAURO_iGlne4oWSPmewvj02DqBEylIh7k4ipYBy5r2ZN4u0rS1uS5njAHZlil1-u0T5WcYD4EHjfeJ5Gtd5SPxQ-EkX3k8or9vp_h00Wtq-lgFeZ2-lN5WcCQmyWqv1nkSBzkAQQYVks4Cr8Mk4Up1BNeg8VcE-X-TkOEU:1xTHbF:9X4NRXlSXmIYDkRA110aIYkXsRPgkkw3Vuv7GWL0LP4",
+    "expire_date": "2026-11-17T12:13:45.906Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "6uh1i3ied00xbdauvh7bpf82retgce4s",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2pBimYG4dO8ZCMMMUjWQlHbVeHdt0oVu_3vvbyrEdSlh7TKHidVFoTr9bhTTU-oO-BHrvenU6jJPpHdFH7TrW2N5XQ_376DEXr41WU8ekxBnKzhGD4RM5PyQUdh4l9nSIAkMypgNwzmCz-DGlC0Binp_ABgEOQg:1xTvz3:Ll_1yzrxpewtlMVUgGuVYYFRLDnQE-c3LzPRz-X9yMQ",
+    "expire_date": "2026-11-19T07:21:01.691Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7nn4fb8rsjkmlakqobvqeuun5k2mrq46",
+  "fields": {
+    "session_data": ".eJxVjDkOwjAURO_iGlne4oWSPmewvj02DqBEylIh7k4ipYBy5r2ZN4u0rS1uS5njAHZlil1-u0T5WcYD4EHjfeJ5Gtd5SPxQ-EkX3k8or9vp_h00Wtq-lgFeZ2-lN5WcCQmyWqv1nkSBzkAQQYVks4Cr8Mk4Up1BNeg8VcE-X-TkOEU:1xRmI3:gASYiZ1g0cznFJqd6tlQUR1CtjQhcxpQ_hlbot9FiZM",
+    "expire_date": "2026-11-13T08:35:43.268Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7ow82vdb8ieupnzk0lyh0i0tyidevp0s",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xVk5I:GF9o9ihIz7MrAD0_zimXnKIM1Q6Ay1mFeZ6PE9UUoM0",
+    "expire_date": "2026-11-24T07:02:56.767Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7yvmr8tlr2d63amzufthctr6st8w44xa",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xULJY:IkPmMATIFdEij4wmh8uy-JtFG9UccreJJZ5uMhKRrbU",
+    "expire_date": "2026-11-20T10:23:52.924Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "8655cryn84m6z3n72o5rmfwf4mbdtqbp",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEDpcC4dO83kBkeUjU0Ke3K-O_apAvd3nPOfYlA21rD1vMSpiTOAsXpd2OKj9x2kO7UbrOMc1uXieWuyIN2eZ1Tfl4O9--gUq_fWg26AJjoAW0hKMbxyBqjYhVdAhzROU2UcnJYgL3KPmsL3vvBoNUk3h_VRzdS:1xTxEN:in5ciD9vGnAgNwU7B3XaRzh9DDEmGvCV29I0iE-wyNA",
+    "expire_date": "2026-11-19T08:40:55.482Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "8olj8nln65h45lr3ilmcpj35r5khj0c6",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUiF0:pPYRDLlZ1Rn-8pgN8vZb0iQm0a06QMcC6xjErLrVBU0",
+    "expire_date": "2026-11-21T10:52:42.303Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "9pgn1c5td06szo9za33d9qgb0cd07k59",
+  "fields": {
+    "session_data": ".eJxVjDkOwjAURO_iGlne4oWSPmewvj02DqBEylIh7k4ipYBy5r2ZN4u0rS1uS5njAHZlil1-u0T5WcYD4EHjfeJ5Gtd5SPxQ-EkX3k8or9vp_h00Wtq-lgFeZ2-lN5WcCQmyWqv1nkSBzkAQQYVks4Cr8Mk4Up1BNeg8VcE-X-TkOEU:1xTFKr:5YLH8WAp4YKibIm4GjMBG7qiDE9nOyu136B3rPGPbCE",
+    "expire_date": "2026-11-17T09:48:41.839Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "9zh3x01jd7v8fydulukndlpnejq6j0nx",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUiGs:X21TJvncUqEFJRxc4lz0ao515JYzFRur7mUhpmegxvA",
+    "expire_date": "2026-11-21T10:54:38.995Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "blyxke8njfbexrq834iku0adpnipyspl",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUH5C:4Fu2EzzMd4JiiO7Lyx4yRc5K8sGAYmOwfTXAN-Q-1hg",
+    "expire_date": "2026-11-20T05:52:46.224Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "bpi2p5ggdyuk31ax6gdthcqj5883wyyc",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUfD2:-raPMsTvefe24zLM0nH5PtYquRDoNlNNvP7jiKu_MVE",
+    "expire_date": "2026-11-21T07:38:28.842Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "cpcds7n5j9ce7casei347se2q4gwu3bg",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSHA_Jwyvc-All0cnEQgGbuKcvcYyUVSPWlm9N4swL7lsLe0hoXYlUl2-WUR8JlKF_SAcq8ca9nWJfKe8NM2PlVKr9vZ_h1kaLnfCqnHRNGjMiAFwrHjQPZgSYGLZiBJCoySdhYatfOovY3GaZqdcpF9vuLMN8c:1xW7UR:RpMKqBeJG5VslLm-ZBHPjr1daPtnewD1m5CFc0fFZlA",
+    "expire_date": "2026-11-25T08:02:27.962Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "cqn6t5yc8h33zlgfq9ero443xo9zoevd",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUJ1A:jBj2mbvz7kN2Gr3yN-H58OjUPxT2UU4xLDRT1bN039Q",
+    "expire_date": "2026-11-20T07:56:44.845Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "gcvkt51vrstb68np0fsyysz1gzhkie5u",
+  "fields": {
+    "session_data": ".eJxVjEsOwjAMBe-SNYqo7TQJS_Y9Q-XEDimgVupnhbg7VOoCtm9m3sv0vK213xad-0HMxaA5_W6J80PHHcidx9tk8zSu85DsrtiDLrabRJ_Xw_07qLzUb-0YtSVuwHuSjCIIBDGQQ3JnDL5wLBRbT5iDQJNAoU0lOfYONGow7w-_RTcl:1xRp1b:3gv5WUM-46rq81Q1lvJvhSdmzri9lEtaoRUGSvH7s_g",
+    "expire_date": "2026-11-13T11:30:55.773Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "hufg0wurayrb0aaqt0k9wyah3zfdeztk",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xVQCI:9dH-w4ZDcka-rYaMeg7kXn_QrQdvigTIaORHeR226eU",
+    "expire_date": "2026-11-23T09:48:50.692Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "irto9maw3v9phuz7rpbxi3ptefvpvlzz",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUiDB:aAuJ4ly3wBwHObgQutfrEjGxCOGhfuwGC-UdFz9w0-w",
+    "expire_date": "2026-11-21T10:50:49.245Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "iy56iwthn485a34exotwv1drlu6ehwy3",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUj4p:8onI0NwklmKWDNRFQvwz0OCTHjJAYDb_kg-3FOWDAyg",
+    "expire_date": "2026-11-21T11:46:15.264Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "jebau59e0f8wgeteu674n579w9z38ba4",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUiFG:EJNddXqsF7e96mAnLxap8oKjPB_1JSHnRkemjKJY3Gs",
+    "expire_date": "2026-11-21T10:52:58.369Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "js9d8d3aqqkof7iu5f1jvpd8n24y0ezr",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xVOTB:MJhJGD2NSi6uPWej-gpTJNot_fnweKOoOImRYClYnAQ",
+    "expire_date": "2026-11-23T07:58:09.256Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "knhovrjm0g6y7hg1jb4u3tjsu7r6n8rk",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xVML8:RljrVujsljbUxnQH8k22lxsxaDprd-LRGMwx_0D7Y9c",
+    "expire_date": "2026-11-23T05:41:42.707Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "lbqo4jq00r1oyoj9dlb03mik681kk0f3",
+  "fields": {
+    "session_data": ".eJyrVkrPz0_PSY3PTywtyYgvLkksSVWyUnI3MQk1CvPLyY0093FNN8rO8S729LfILfWxyM0P8SkLM4lICjdPzQ8LCTJQ0kE1IjMvsyQTaEpKfGIJ0CQjAyMzXUNDXUOLEAMzKyMTK2NTPXMLU0MjI20DAysDA6VaAHFoKOQ:1xTZ5v:eAiBQ_NRie4DH6C1woZq0A4c1GUec0wp8u6GCc2xbZk",
+    "expire_date": "2026-11-18T06:54:35.872Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "mc3taezjddbgr8rh7x1wpcvuw5tiipvw",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2pBimYG4dO8ZCMMMUjWQlHbVeHdt0oVu_3vvbyrEdSlh7TKHidVFoTr9bhTTU-oO-BHrvenU6jJPpHdFH7TrW2N5XQ_376DEXr41WU8ekxBnKzhGD4RM5PyQUdh4l9nSIAkMypgNwzmCz-DGlC0Binp_ABgEOQg:1xTurO:vSlqsctdxx9W3Pv838G9RZbQHhgkIgQIiBkhsAivzD8",
+    "expire_date": "2026-11-19T06:09:02.204Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "oa6z3u85kfqi340g12chpj4js8htism6",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xW5XN:e23z0whWNVyBt6hAnd826voS6y9L8g0NrqNFSXrQas0",
+    "expire_date": "2026-11-25T05:57:21.205Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qckr3bv4mzuc3ebenqhfcj5evm61hr89",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUILz:3N0dwzG-294gpWtZGruRjI_eBQ6thlOep1zFW8PdX-g",
+    "expire_date": "2026-11-20T07:14:11.556Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qdzog5pqs5xbyw512oi6da4b1j05kgbf",
+  "fields": {
+    "session_data": ".eJxVjDkOwjAURO_iGlne4oWSPmewvj02DqBEylIh7k4ipYBy5r2ZN4u0rS1uS5njAHZlil1-u0T5WcYD4EHjfeJ5Gtd5SPxQ-EkX3k8or9vp_h00Wtq-lgFeZ2-lN5WcCQmyWqv1nkSBzkAQQYVks4Cr8Mk4Up1BNeg8VcE-X-TkOEU:1xTCat:v905C8ShFqiNYBgpKLTz27cQHwFjFBytHl1_1TiS6sQ",
+    "expire_date": "2026-11-17T06:53:03.264Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qeyll3vpd2bm2airdxqy7dfnhmkzoeqt",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xTyuB:e3HbLugXjUEOEGikeA2MjN3jzTHdhCLUjmjzSqHRQUc",
+    "expire_date": "2026-11-19T10:28:11.714Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qozuhmuavu3hmqydykk6uiyntfvd6s67",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2pAyFAdcuu8ZCAODVA0kpV0Z765NutDtf-_9l_BhW4vfOi9-TuIijDj9bhTig-sO0j3UW5Ox1XWZSe6KPGiXU0v8vB7u30EJvXzrMRlmzIoCRouDwhGBHWjOIyUwNitngIjc2aImbQkyap2BaTAqxSjeH-j-OA8:1xSrDB:YHs8qjJsr4IU9aFtEn4SI7rMkvCju8iCdZ8Rh11YDJ4",
+    "expire_date": "2026-11-16T08:03:09.805Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qrlqcb1rjsn1vch6txl3e6zomkbbej1n",
+  "fields": {
+    "session_data": ".eJyrVkrPz0_PSY3PTywtyYgvLkksSVWyUkoMLvPwysmN8Iz3Kck2SLQsLw0N9wyPKIrwyqh09sgtzQkLsSwv94gI8A9U0kE1IjMvsyQTaEpKfGIJ0CQjAyMzXUNDXUOLEAMzKyNTK0NTPTMgMDbQNjCwMjBQqgUA6sEqMg:1xTZ6Z:5u8eoYslJbF9a8JOGoRUvD_XhjZT3nQfqmMGF_PKflE",
+    "expire_date": "2026-11-18T06:55:15.666Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "rqmm29mkjcqzx91b16u0hdsh9xowe8gl",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSHA_Jwyvc-All0cnEQgGbuKcvcYyUVSPWlm9N4swL7lsLe0hoXYlUl2-WUR8JlKF_SAcq8ca9nWJfKe8NM2PlVKr9vZ_h1kaLnfCqnHRNGjMiAFwrHjQPZgSYGLZiBJCoySdhYatfOovY3GaZqdcpF9vuLMN8c:1xW7Uk:dMfqWZcdJjboKUl8_xL-_eBZbWa3JClt0TnVrOvKQYs",
+    "expire_date": "2026-11-25T08:02:46.294Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "sk7lyrtpwld36bkld9twogsp0nbt62tm",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSHA_Jwyvc-All0cnEQgGbuKcvcYyUVSPWlm9N4swL7lsLe0hoXYlUl2-WUR8JlKF_SAcq8ca9nWJfKe8NM2PlVKr9vZ_h1kaLnfCqnHRNGjMiAFwrHjQPZgSYGLZiBJCoySdhYatfOovY3GaZqdcpF9vuLMN8c:1xW7UD:qa7DqETQXXtj-Rte7gyKplEoPF64HhAIgnyZXNOUshk",
+    "expire_date": "2026-11-25T08:02:13.321Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "u08qnugwq055yq6d1sn9ghca0uhsvqmn",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSHA_Jwyvc-All0cnEQgGbuKcvcYyUVSPWlm9N4swL7lsLe0hoXYlUl2-WUR8JlKF_SAcq8ca9nWJfKe8NM2PlVKr9vZ_h1kaLnfCqnHRNGjMiAFwrHjQPZgSYGLZiBJCoySdhYatfOovY3GaZqdcpF9vuLMN8c:1xSuay:LDR6ltNOQg3E9pDz30_VrI9wATNdhw0XJVTQUuldDLY",
+    "expire_date": "2026-11-16T11:39:56.541Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "unuefet32mfhjyr6h63nm6eoisjew2f7",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2pBimYG4dO8ZCMMMUjWQlHbVeHdt0oVu_3vvbyrEdSlh7TKHidVFoTr9bhTTU-oO-BHrvenU6jJPpHdFH7TrW2N5XQ_376DEXr41WU8ekxBnKzhGD4RM5PyQUdh4l9nSIAkMypgNwzmCz-DGlC0Binp_ABgEOQg:1xTe5P:3wrlrXgLdYSTNUXH4BBaoKn-7UaB9kCEkB6yBTMjEIg",
+    "expire_date": "2026-11-18T12:14:23.490Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "xbpjkb208b9htffs1m827uvepr6szibo",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlms15-Ykj5nsHbXDg6gRIqTCnF3iJQC2jcz76USbWtNWytLGrO6KAB1-h2Z5FGmneQ7TbdZyzyty8h6V_RBm-7nXJ7Xw_07qNTqt0aEINYa6LzH89CxARfYZxAmsCZ0HocQS8yDReOjI-NRCmMUcpaLU-8P0683SA:1xUdUc:pFCjDIBPqD4NfQv5qMbAnhBcjl8HAIhqrPKaqxXQRj8",
+    "expire_date": "2026-11-21T05:48:30.426Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "xp5ugpo40l0yz1oun1e1z5509lc7z8y1",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAQBP_iOrIw5wOcMj1vsM7ncyCJbAlDFeXvAYkiabaYnd238rStk9-qLH6O6qqsuvyyQPyUfBTxQfleNJe8LnPQh6LPtuqxRHndTvfvYKI67WsywF3LAJJSxL7HZPcUZELTQDTdgDsOLkHTinMUcEhogU2QoafA6vMF4084EQ:1xSprR:feI6Xu1-qj4H2m4W07Xp8-nve8pjIpecnPMN390HS3U",
+    "expire_date": "2026-11-16T06:36:37.962Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "yknlwiifivvsfvt5kgag45ig2n8572fo",
+  "fields": {
+    "session_data": ".eJxVjDkOwjAUBe_iGll8O94o6TmD9ReDA8iR4qRC3B0ipYD2zcx7qYzrUvPay5xHUScFTh1-R0J-lLYRuWO7TZqntswj6U3RO-36Mkl5nnf376Bir9_aJiJgIz4G4FA8HyGFqynkDUdnxFqGkiCIT3GwHHEAsQ7JsRVCSur9AQOfODc:1xW7q4:yS2bjaKf0q4CTWMJ0HbO6E47q4Md1vCuGFf9QMaFfaI",
+    "expire_date": "2026-11-25T08:24:48.388Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "0609ee71-f978-4196-9fac-ce5aa0959629",
+  "fields": {
+    "name": "qwww",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-12T09:57:33.123Z",
+    "updated_at": "2026-11-12T09:57:33.123Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+  "fields": {
+    "name": "Netwave",
+    "legal_name": "Netwave",
+    "trading_name": "",
+    "business_email": "arjit0202323@gmail.com",
+    "contact_phone": "98234 11280",
+    "country": "IN",
+    "state": "10",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "Pune",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-20T09:26:47.542Z",
+    "updated_at": "2026-11-20T09:26:47.542Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+  "fields": {
+    "name": "devops",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-19T08:02:33.402Z",
+    "updated_at": "2026-11-19T08:02:33.402Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+  "fields": {
+    "name": "asdfg",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-16T05:38:51.031Z",
+    "updated_at": "2026-11-16T05:38:51.031Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "2136795d-847b-41c0-8fdb-7616a8195e79",
+  "fields": {
+    "name": "qweeeen",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-13T10:26:55.758Z",
+    "updated_at": "2026-11-13T10:26:55.758Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "21b23298-73b9-4676-99ff-11579762386c",
+  "fields": {
+    "name": "BVCXX CV",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-19T09:46:01.026Z",
+    "updated_at": "2026-11-19T09:46:01.026Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+  "fields": {
+    "name": "Boostr",
+    "legal_name": "Boostr",
+    "trading_name": "",
+    "business_email": "rituparna@gmail.com",
+    "contact_phone": "98234 11233",
+    "country": "IN",
+    "state": "18",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "Bhubaneswar",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-20T06:19:26.964Z",
+    "updated_at": "2026-11-21T10:24:38.871Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+  "fields": {
+    "name": "xfcngfvcmbh ,",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-16T07:32:55.759Z",
+    "updated_at": "2026-11-16T07:32:55.759Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+  "fields": {
+    "name": "nothing",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-19T08:10:54.112Z",
+    "updated_at": "2026-11-19T08:10:54.112Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+  "fields": {
+    "name": "poi",
+    "legal_name": "poi",
+    "trading_name": "",
+    "business_email": "mishra@gmail.com",
+    "contact_phone": "98234 11299",
+    "country": "IN",
+    "state": "17",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "Pune",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-19T11:52:44.742Z",
+    "updated_at": "2026-11-19T11:52:44.742Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+  "fields": {
+    "name": "iswara tech",
+    "legal_name": "iswara tech",
+    "trading_name": "",
+    "business_email": "gorav0202323@gmail.com",
+    "contact_phone": "98234 11233",
+    "country": "IN",
+    "state": "17",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "Pune",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-21T07:00:13.490Z",
+    "updated_at": "2026-11-21T07:00:13.490Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+  "fields": {
+    "name": "Acme Industries Pvt Ltd",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-13T08:03:24.831Z",
+    "updated_at": "2026-11-13T08:03:24.831Z"
+  }
+},
+{
+  "model": "core.organization",
+  "pk": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+  "fields": {
+    "name": "xyz",
+    "legal_name": "",
+    "trading_name": "",
+    "business_email": "",
+    "contact_phone": "",
+    "country": "IN",
+    "state": "",
+    "default_currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "billing_address": "",
+    "status": "active",
+    "ai_disabled": false,
+    "created_at": "2026-11-19T08:04:47.517Z",
+    "updated_at": "2026-11-19T08:04:47.517Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 1,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "user": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-12T09:57:33.129Z",
+    "updated_at": "2026-11-12T09:57:33.129Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 2,
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "user": [
+      "rahul@acme.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-13T08:03:24.919Z",
+    "updated_at": "2026-11-13T08:03:24.919Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 3,
+  "fields": {
+    "organization": "2136795d-847b-41c0-8fdb-7616a8195e79",
+    "user": [
+      "ankitamohanty45@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-13T10:26:55.778Z",
+    "updated_at": "2026-11-13T10:26:55.778Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 4,
+  "fields": {
+    "organization": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+    "user": [
+      "ankitamohanty024@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-16T05:38:51.057Z",
+    "updated_at": "2026-11-16T05:38:51.057Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 5,
+  "fields": {
+    "organization": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+    "user": [
+      "ankitamohanty@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-16T07:32:55.772Z",
+    "updated_at": "2026-11-16T07:32:55.772Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 6,
+  "fields": {
+    "organization": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+    "user": [
+      "ankitabiswal@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-19T08:02:33.437Z",
+    "updated_at": "2026-11-19T08:02:33.437Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 7,
+  "fields": {
+    "organization": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+    "user": [
+      "sitalnayak@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-19T08:04:47.526Z",
+    "updated_at": "2026-11-19T08:04:47.526Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 8,
+  "fields": {
+    "organization": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+    "user": [
+      "ipsitasahu@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-19T08:10:54.172Z",
+    "updated_at": "2026-11-19T08:10:54.172Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 9,
+  "fields": {
+    "organization": "21b23298-73b9-4676-99ff-11579762386c",
+    "user": [
+      "ankitamohanty0202323@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-19T09:46:01.054Z",
+    "updated_at": "2026-11-19T09:46:01.054Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 10,
+  "fields": {
+    "organization": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "user": [
+      "mishra@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-19T11:52:44.757Z",
+    "updated_at": "2026-11-19T11:52:44.757Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 11,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "user": [
+      "rituparna@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-20T06:19:26.964Z",
+    "updated_at": "2026-11-20T06:19:26.964Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 12,
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "user": [
+      "arjit0202323@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-20T09:26:47.542Z",
+    "updated_at": "2026-11-20T09:26:47.542Z"
+  }
+},
+{
+  "model": "core.membership",
+  "pk": 13,
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "user": [
+      "gorav0202323@gmail.com"
+    ],
+    "role": "owner",
+    "active": true,
+    "created_at": "2026-11-21T07:00:13.517Z",
+    "updated_at": "2026-11-21T07:00:13.517Z"
+  }
+},
+{
+  "model": "core.customer",
+  "pk": "0fff9eea-8852-4c1d-a56c-0ec50720b7f4",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "Ankita Mohanty",
+    "contact_name": "",
+    "email": "ankitamohanty020@gmail.com",
+    "phone": "98234 11290",
+    "billing_address": "",
+    "gstin": "",
+    "state": "",
+    "payment_terms_days": 30,
+    "notes": "",
+    "active": true,
+    "opt_out": false,
+    "opt_out_recorded_at": null,
+    "created_at": "2026-11-20T06:22:29.032Z",
+    "updated_at": "2026-11-20T06:22:29.032Z"
+  }
+},
+{
+  "model": "core.customer",
+  "pk": "6f594d14-c770-4ef1-91d2-0bc9369181fe",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "name": "Ankita",
+    "contact_name": "",
+    "email": "",
+    "phone": "98234 11290",
+    "billing_address": "",
+    "gstin": "",
+    "state": "",
+    "payment_terms_days": 30,
+    "notes": "",
+    "active": true,
+    "opt_out": false,
+    "opt_out_recorded_at": null,
+    "created_at": "2026-11-20T09:28:08.586Z",
+    "updated_at": "2026-11-20T09:28:08.586Z"
+  }
+},
+{
+  "model": "core.customer",
+  "pk": "84d150e5-6934-4055-aa2b-c3b01423c7f9",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "Ankita Mohanty",
+    "contact_name": "",
+    "email": "ankitamohanty020@gmail.com",
+    "phone": "98234 11290",
+    "billing_address": "",
+    "gstin": "",
+    "state": "",
+    "payment_terms_days": 30,
+    "notes": "",
+    "active": true,
+    "opt_out": false,
+    "opt_out_recorded_at": null,
+    "created_at": "2026-11-16T10:59:23.954Z",
+    "updated_at": "2026-11-16T10:59:23.954Z"
+  }
+},
+{
+  "model": "core.customer",
+  "pk": "91f03c33-9691-4c87-95d3-c6fb9dc12b78",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "sital nayak",
+    "contact_name": "",
+    "email": "sital@gmail.com",
+    "phone": "98234 11244",
+    "billing_address": "",
+    "gstin": "",
+    "state": "",
+    "payment_terms_days": 30,
+    "notes": "",
+    "active": true,
+    "opt_out": false,
+    "opt_out_recorded_at": null,
+    "created_at": "2026-11-21T07:01:14.752Z",
+    "updated_at": "2026-11-21T07:01:14.752Z"
+  }
+},
+{
+  "model": "core.customer",
+  "pk": "b990f6be-5f8b-4592-bbd0-d24c79780004",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "Abhishek",
+    "contact_name": "",
+    "email": "ankitamohanty00@gmail.com",
+    "phone": "98234 11291",
+    "billing_address": "",
+    "gstin": "",
+    "state": "",
+    "payment_terms_days": 30,
+    "notes": "",
+    "active": true,
+    "opt_out": false,
+    "opt_out_recorded_at": null,
+    "created_at": "2026-11-16T11:07:32.324Z",
+    "updated_at": "2026-11-16T11:07:32.324Z"
+  }
+},
+{
+  "model": "core.customer",
+  "pk": "ceaa143b-016e-449c-a7e6-01ce748197b6",
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "name": "XYZ Technologies Pvt Ltd",
+    "contact_name": "Priya Mehta",
+    "email": "priya@xyztechnologies.com",
+    "phone": "9876543210",
+    "billing_address": "Plot 42, MIDC, Pune - 411001",
+    "gstin": "27AABCX1234A1Z5",
+    "state": "27",
+    "payment_terms_days": 45,
+    "notes": "Updated",
+    "active": true,
+    "opt_out": false,
+    "opt_out_recorded_at": null,
+    "created_at": "2026-11-17T11:36:10.034Z",
+    "updated_at": "2026-11-17T11:43:15.402Z"
+  }
+},
+{
+  "model": "core.invoice",
+  "pk": "2237d978-bc2a-4a83-b747-1732bf390c04",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "customer": "91f03c33-9691-4c87-95d3-c6fb9dc12b78",
+    "invoice_number": "2555",
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-11-20",
+    "currency": "INR",
+    "subtotal_minor": 4000000,
+    "discount_minor": 0,
+    "tax_minor": 480000,
+    "total_minor": 4480000,
+    "status": "issued",
+    "source": "manual",
+    "notes": "",
+    "created_by": [
+      "gorav0202323@gmail.com"
+    ],
+    "updated_by": null,
+    "import_batch": null,
+    "created_at": "2026-11-21T07:03:57.754Z",
+    "updated_at": "2026-11-21T07:03:57.754Z"
+  }
+},
+{
+  "model": "core.invoice",
+  "pk": "766d0340-aa81-44fd-89f5-daa25b3a3127",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "customer": "b990f6be-5f8b-4592-bbd0-d24c79780004",
+    "invoice_number": "12334",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-11-16",
+    "currency": "INR",
+    "subtotal_minor": 4100000000000,
+    "discount_minor": 0,
+    "tax_minor": 492000000000,
+    "total_minor": 4592000000000,
+    "status": "issued",
+    "source": "manual",
+    "notes": "",
+    "created_by": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "updated_by": null,
+    "import_batch": null,
+    "created_at": "2026-11-16T11:09:11.906Z",
+    "updated_at": "2026-11-16T11:09:11.906Z"
+  }
+},
+{
+  "model": "core.invoice",
+  "pk": "b7f5de65-b44e-4665-9be1-6d688a8011f6",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "customer": "0fff9eea-8852-4c1d-a56c-0ec50720b7f4",
+    "invoice_number": "123",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-11-19",
+    "currency": "INR",
+    "subtotal_minor": 25000000,
+    "discount_minor": 0,
+    "tax_minor": 4500000,
+    "total_minor": 29500000,
+    "status": "issued",
+    "source": "manual",
+    "notes": "",
+    "created_by": [
+      "rituparna@gmail.com"
+    ],
+    "updated_by": null,
+    "import_batch": null,
+    "created_at": "2026-11-20T06:27:32.068Z",
+    "updated_at": "2026-11-20T06:27:32.068Z"
+  }
+},
+{
+  "model": "core.invoice",
+  "pk": "d06e886f-482f-4d45-934f-44454cf61a94",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "customer": "84d150e5-6934-4055-aa2b-c3b01423c7f9",
+    "invoice_number": "232344",
+    "invoice_date": "2026-11-14",
+    "due_date": "2026-11-15",
+    "currency": "INR",
+    "subtotal_minor": 10,
+    "discount_minor": 0,
+    "tax_minor": 1,
+    "total_minor": 11,
+    "status": "issued",
+    "source": "manual",
+    "notes": "",
+    "created_by": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "updated_by": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "import_batch": null,
+    "created_at": "2026-11-16T11:00:31.428Z",
+    "updated_at": "2026-11-16T11:03:10.586Z"
+  }
+},
+{
+  "model": "core.invoice",
+  "pk": "e6bc793e-1ded-4c6d-81d4-a4283d35ef14",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "customer": "6f594d14-c770-4ef1-91d2-0bc9369181fe",
+    "invoice_number": "2333",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-11-19",
+    "currency": "INR",
+    "subtotal_minor": 70000000,
+    "discount_minor": 0,
+    "tax_minor": 12600000,
+    "total_minor": 82600000,
+    "status": "issued",
+    "source": "manual",
+    "notes": "",
+    "created_by": [
+      "arjit0202323@gmail.com"
+    ],
+    "updated_by": null,
+    "import_batch": null,
+    "created_at": "2026-11-20T09:30:01.845Z",
+    "updated_at": "2026-11-20T09:30:01.845Z"
+  }
+},
+{
+  "model": "core.invoiceitem",
+  "pk": "006bff82-7703-4518-844f-c3c9e692571e",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "invoice": "e6bc793e-1ded-4c6d-81d4-a4283d35ef14",
+    "product": "d29f1778-8718-4cd7-b20b-7dc7c8002d58",
+    "description": "laptop",
+    "quantity": "1.0000",
+    "unit_price_minor": 70000000,
+    "discount_minor": 0,
+    "line_total_minor": 70000000,
+    "gst_rate_bps": 1800,
+    "gst_rate_name": "18% GST",
+    "hsn_sac": "2344",
+    "gst_tax_minor": 12600000,
+    "gst_cgst_minor": 6300000,
+    "gst_sgst_minor": 6300000,
+    "gst_igst_minor": 0,
+    "sort_order": 0
+  }
+},
+{
+  "model": "core.invoiceitem",
+  "pk": "61702154-b464-4a68-809b-160267cf8233",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "invoice": "d06e886f-482f-4d45-934f-44454cf61a94",
+    "product": "e10774b3-9cca-4086-b0b4-0bd9d2fb9990",
+    "description": "laptop",
+    "quantity": "1.0000",
+    "unit_price_minor": 10,
+    "discount_minor": 0,
+    "line_total_minor": 10,
+    "gst_rate_bps": 1200,
+    "gst_rate_name": "12% GST",
+    "hsn_sac": "98279",
+    "gst_tax_minor": 1,
+    "gst_cgst_minor": 0,
+    "gst_sgst_minor": 1,
+    "gst_igst_minor": 0,
+    "sort_order": 0
+  }
+},
+{
+  "model": "core.invoiceitem",
+  "pk": "62c3dd3b-fb90-4f75-b8f6-7959b955f5da",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "invoice": "2237d978-bc2a-4a83-b747-1732bf390c04",
+    "product": "7be3b20b-7357-493e-b0dc-d646c4ab2a00",
+    "description": "laptop",
+    "quantity": "1.0000",
+    "unit_price_minor": 4000000,
+    "discount_minor": 0,
+    "line_total_minor": 4000000,
+    "gst_rate_bps": 1200,
+    "gst_rate_name": "12% GST",
+    "hsn_sac": "2333",
+    "gst_tax_minor": 480000,
+    "gst_cgst_minor": 240000,
+    "gst_sgst_minor": 240000,
+    "gst_igst_minor": 0,
+    "sort_order": 0
+  }
+},
+{
+  "model": "core.invoiceitem",
+  "pk": "edb4d344-d48d-4474-a10a-805d06aca176",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "invoice": "766d0340-aa81-44fd-89f5-daa25b3a3127",
+    "product": "e10774b3-9cca-4086-b0b4-0bd9d2fb9990",
+    "description": "laptop",
+    "quantity": "82.0000",
+    "unit_price_minor": 50000000000,
+    "discount_minor": 0,
+    "line_total_minor": 4100000000000,
+    "gst_rate_bps": 1200,
+    "gst_rate_name": "12% GST",
+    "hsn_sac": "98279",
+    "gst_tax_minor": 492000000000,
+    "gst_cgst_minor": 246000000000,
+    "gst_sgst_minor": 246000000000,
+    "gst_igst_minor": 0,
+    "sort_order": 0
+  }
+},
+{
+  "model": "core.invoiceitem",
+  "pk": "efc465d9-7ae6-462b-8935-06e1ab6a2064",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "invoice": "b7f5de65-b44e-4665-9be1-6d688a8011f6",
+    "product": "f25290b4-2f40-498a-8527-06a2c44edc56",
+    "description": "electronic",
+    "quantity": "5.0000",
+    "unit_price_minor": 5000000,
+    "discount_minor": 0,
+    "line_total_minor": 25000000,
+    "gst_rate_bps": 1800,
+    "gst_rate_name": "18% GST",
+    "hsn_sac": "566",
+    "gst_tax_minor": 4500000,
+    "gst_cgst_minor": 2250000,
+    "gst_sgst_minor": 2250000,
+    "gst_igst_minor": 0,
+    "sort_order": 0
+  }
+},
+{
+  "model": "core.payment",
+  "pk": "0f936723-c3b0-45e1-b022-1ec6f7f1122f",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "customer": "0fff9eea-8852-4c1d-a56c-0ec50720b7f4",
+    "payment_date": "2026-11-18",
+    "amount_minor": 5000000,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "reference": "1234",
+    "notes": "",
+    "status": "active",
+    "idempotency_key": "",
+    "recorded_by": [
+      "rituparna@gmail.com"
+    ],
+    "source": "manual",
+    "created_at": "2026-11-20T06:26:48.130Z",
+    "updated_at": "2026-11-20T06:26:48.130Z"
+  }
+},
+{
+  "model": "core.payment",
+  "pk": "17f258d9-eb77-4ca1-946a-98a1ae7228a3",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "customer": "91f03c33-9691-4c87-95d3-c6fb9dc12b78",
+    "payment_date": "2026-11-20",
+    "amount_minor": 8000000,
+    "currency": "INR",
+    "method": "cheque",
+    "reference": "1234",
+    "notes": "",
+    "status": "active",
+    "idempotency_key": "",
+    "recorded_by": [
+      "gorav0202323@gmail.com"
+    ],
+    "source": "manual",
+    "created_at": "2026-11-21T07:03:13.654Z",
+    "updated_at": "2026-11-21T07:03:13.654Z"
+  }
+},
+{
+  "model": "core.payment",
+  "pk": "4596fc14-484e-4974-b6d9-b037eb9065b2",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "customer": "b990f6be-5f8b-4592-bbd0-d24c79780004",
+    "payment_date": "2026-11-16",
+    "amount_minor": 20000000,
+    "currency": "INR",
+    "method": "cash",
+    "reference": "",
+    "notes": "",
+    "status": "active",
+    "idempotency_key": "",
+    "recorded_by": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "source": "manual",
+    "created_at": "2026-11-16T11:09:56.120Z",
+    "updated_at": "2026-11-16T11:09:56.121Z"
+  }
+},
+{
+  "model": "core.payment",
+  "pk": "aced0ff3-ef39-4a60-9a8e-976fbdd9d875",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "customer": "84d150e5-6934-4055-aa2b-c3b01423c7f9",
+    "payment_date": "2026-11-16",
+    "amount_minor": 500000,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "reference": "1234",
+    "notes": "",
+    "status": "active",
+    "idempotency_key": "",
+    "recorded_by": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "source": "manual",
+    "created_at": "2026-11-16T11:02:36.170Z",
+    "updated_at": "2026-11-16T11:02:36.170Z"
+  }
+},
+{
+  "model": "core.payment",
+  "pk": "e759a5dd-9f07-4c11-aa0e-9f4b18358fa8",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "customer": "6f594d14-c770-4ef1-91d2-0bc9369181fe",
+    "payment_date": "2026-11-19",
+    "amount_minor": 5000000,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "reference": "1234",
+    "notes": "",
+    "status": "active",
+    "idempotency_key": "",
+    "recorded_by": [
+      "arjit0202323@gmail.com"
+    ],
+    "source": "manual",
+    "created_at": "2026-11-20T09:29:21.270Z",
+    "updated_at": "2026-11-20T09:29:21.270Z"
+  }
+},
+{
+  "model": "core.paymentallocation",
+  "pk": "ba0b1e45-f401-4e5f-abf6-29f44f1b38f3",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "payment": "4596fc14-484e-4974-b6d9-b037eb9065b2",
+    "invoice": "766d0340-aa81-44fd-89f5-daa25b3a3127",
+    "amount_minor": 20000000,
+    "created_by": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "created_at": "2026-11-16T11:09:56.135Z",
+    "reversed_at": null,
+    "reversed_by": null
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 1,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-12T09:54:56.599Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 2,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-12T09:54:59.058Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 3,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-12T09:55:16.145Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 4,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-12T09:55:17.557Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 5,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-12T09:55:18.293Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 6,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-12T09:55:18.513Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 7,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "1",
+    "summary": "Registered user ankitamohanty020@gmail.com with organization qwww",
+    "request_id": "",
+    "created_at": "2026-11-12T09:57:33.141Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 8,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "1",
+    "summary": "User ankitamohanty020@gmail.com signed out",
+    "request_id": "4950154c-9dcf-48a1-bbac-0bcceb3149e7",
+    "created_at": "2026-11-12T10:16:55.665Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 9,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-13T05:44:21.949Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 10,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "test@finpilot.local",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-13T06:03:03.958Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 11,
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "2",
+    "summary": "Registered user rahul@acme.com with organization Acme Industries Pvt Ltd",
+    "request_id": "",
+    "created_at": "2026-11-13T08:03:25.091Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 12,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "2",
+    "summary": "User rahul@acme.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-13T08:05:43.248Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 13,
+  "fields": {
+    "organization": "2136795d-847b-41c0-8fdb-7616a8195e79",
+    "actor": [
+      "ankitamohanty45@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "3",
+    "summary": "Registered user ankitamohanty45@gmail.com with organization qweeeen",
+    "request_id": "",
+    "created_at": "2026-11-13T10:26:55.864Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 14,
+  "fields": {
+    "organization": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+    "actor": [
+      "ankitamohanty024@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "4",
+    "summary": "Registered user ankitamohanty024@gmail.com with organization asdfg",
+    "request_id": "",
+    "created_at": "2026-11-16T05:38:51.112Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 15,
+  "fields": {
+    "organization": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+    "actor": [
+      "ankitamohanty@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "5",
+    "summary": "Registered user ankitamohanty@gmail.com with organization xfcngfvcmbh ,",
+    "request_id": "",
+    "created_at": "2026-11-16T07:32:55.828Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 16,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "1",
+    "summary": "User ankitamohanty020@gmail.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-16T08:57:52.667Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 17,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "product.created",
+    "entity_type": "product",
+    "entity_id": "05461147-b98c-49b6-8416-b9f9961be4c5",
+    "summary": "Created product qweeee",
+    "request_id": "",
+    "created_at": "2026-11-16T10:58:18.879Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 18,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "product.created",
+    "entity_type": "product",
+    "entity_id": "e10774b3-9cca-4086-b0b4-0bd9d2fb9990",
+    "summary": "Created product laptop",
+    "request_id": "",
+    "created_at": "2026-11-16T10:58:51.023Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 19,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "customer.created",
+    "entity_type": "customer",
+    "entity_id": "84d150e5-6934-4055-aa2b-c3b01423c7f9",
+    "summary": "Created customer Ankita Mohanty",
+    "request_id": "",
+    "created_at": "2026-11-16T10:59:23.982Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 20,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "invoice.created",
+    "entity_type": "invoice",
+    "entity_id": "d06e886f-482f-4d45-934f-44454cf61a94",
+    "summary": "Created invoice 232344",
+    "request_id": "",
+    "created_at": "2026-11-16T11:00:31.443Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 21,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "payment.recorded",
+    "entity_type": "payment",
+    "entity_id": "aced0ff3-ef39-4a60-9a8e-976fbdd9d875",
+    "summary": "Recorded payment of ₹5000.00",
+    "request_id": "",
+    "created_at": "2026-11-16T11:02:36.177Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 22,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "invoice.updated",
+    "entity_type": "invoice",
+    "entity_id": "d06e886f-482f-4d45-934f-44454cf61a94",
+    "summary": "Updated invoice 232344",
+    "request_id": "",
+    "created_at": "2026-11-16T11:03:10.603Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 23,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "product.updated",
+    "entity_type": "product",
+    "entity_id": "e10774b3-9cca-4086-b0b4-0bd9d2fb9990",
+    "summary": "Updated product laptop",
+    "request_id": "",
+    "created_at": "2026-11-16T11:06:39.843Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 24,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "product.updated",
+    "entity_type": "product",
+    "entity_id": "05461147-b98c-49b6-8416-b9f9961be4c5",
+    "summary": "Updated product qweeee",
+    "request_id": "",
+    "created_at": "2026-11-16T11:06:52.780Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 25,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "customer.created",
+    "entity_type": "customer",
+    "entity_id": "b990f6be-5f8b-4592-bbd0-d24c79780004",
+    "summary": "Created customer Abhishek",
+    "request_id": "",
+    "created_at": "2026-11-16T11:07:32.334Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 26,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "invoice.created",
+    "entity_type": "invoice",
+    "entity_id": "766d0340-aa81-44fd-89f5-daa25b3a3127",
+    "summary": "Created invoice 12334",
+    "request_id": "",
+    "created_at": "2026-11-16T11:09:11.928Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 27,
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "actor": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "action": "payment.recorded",
+    "entity_type": "payment",
+    "entity_id": "4596fc14-484e-4974-b6d9-b037eb9065b2",
+    "summary": "Recorded payment of ₹200000.00",
+    "request_id": "",
+    "created_at": "2026-11-16T11:09:56.142Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 28,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "2",
+    "summary": "User rahul@acme.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-17T05:32:51.836Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 29,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "2",
+    "summary": "User rahul@acme.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-17T06:21:03.199Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 30,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "2",
+    "summary": "User rahul@acme.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-17T09:17:50.219Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 31,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "2",
+    "summary": "User rahul@acme.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-17T11:13:47.951Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 32,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "2",
+    "summary": "User rahul@acme.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-17T11:18:27.207Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 33,
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "customer.created",
+    "entity_type": "customer",
+    "entity_id": "ceaa143b-016e-449c-a7e6-01ce748197b6",
+    "summary": "Created customer XYZ Technologies Pvt Ltd",
+    "request_id": "",
+    "created_at": "2026-11-17T11:36:10.049Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 34,
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "customer.updated",
+    "entity_type": "customer",
+    "entity_id": "ceaa143b-016e-449c-a7e6-01ce748197b6",
+    "summary": "Updated customer XYZ Technologies Pvt Ltd",
+    "request_id": "",
+    "created_at": "2026-11-17T11:42:40.976Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 35,
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "actor": [
+      "rahul@acme.com"
+    ],
+    "action": "customer.updated",
+    "entity_type": "customer",
+    "entity_id": "ceaa143b-016e-449c-a7e6-01ce748197b6",
+    "summary": "Updated customer XYZ Technologies Pvt Ltd",
+    "request_id": "",
+    "created_at": "2026-11-17T11:43:15.411Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 36,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "ankitamohanty020@gmail.com",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-18T10:05:23.726Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 37,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-18T10:11:15.961Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 38,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-18T10:34:09.573Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 39,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-18T11:18:19.379Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 40,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T04:42:02.301Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 41,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T04:57:58.772Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 42,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T05:26:45.416Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 43,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T06:28:02.101Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 44,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T07:30:55.133Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 45,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed out",
+    "request_id": "135b5589-7676-4710-913d-0ace364b0c0a",
+    "created_at": "2026-11-19T07:39:26.984Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 46,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T07:39:44.525Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 47,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed out",
+    "request_id": "e39fc908-7589-422e-83e4-43bc479329bf",
+    "created_at": "2026-11-19T07:55:38.710Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 48,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed out",
+    "request_id": "5def9ce1-81ed-4655-94d4-21c22db74dc9",
+    "created_at": "2026-11-19T07:55:38.711Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 49,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed out",
+    "request_id": "64e817f7-f5d6-479c-8220-330de0e470bd",
+    "created_at": "2026-11-19T07:55:38.695Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 50,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "test@finpilot.local",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-19T08:00:21.196Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 51,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "test@finpilot.local",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-19T08:00:30.801Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 52,
+  "fields": {
+    "organization": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+    "actor": [
+      "ankitabiswal@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "7",
+    "summary": "Registered user ankitabiswal@gmail.com with organization devops",
+    "request_id": "",
+    "created_at": "2026-11-19T08:02:33.566Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 53,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "ankitabiswal@gmail.com"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "7",
+    "summary": "User ankitabiswal@gmail.com signed out",
+    "request_id": "af61d855-bf0e-4b22-a39e-32a43b944b7e",
+    "created_at": "2026-11-19T08:02:53.759Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 54,
+  "fields": {
+    "organization": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+    "actor": [
+      "sitalnayak@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "8",
+    "summary": "Registered user sitalnayak@gmail.com with organization xyz",
+    "request_id": "",
+    "created_at": "2026-11-19T08:04:47.561Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 55,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "sitalnayak@gmail.com"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "8",
+    "summary": "User sitalnayak@gmail.com signed out",
+    "request_id": "5ff2d345-0e92-4734-972c-309ce50d1233",
+    "created_at": "2026-11-19T08:08:59.669Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 56,
+  "fields": {
+    "organization": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+    "actor": [
+      "ipsitasahu@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "9",
+    "summary": "Registered user ipsitasahu@gmail.com with organization nothing",
+    "request_id": "",
+    "created_at": "2026-11-19T08:10:54.399Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 57,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T09:13:33.588Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 58,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.logout",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed out",
+    "request_id": "7eba9d05-996a-4c46-84d2-a576ad4cf3fa",
+    "created_at": "2026-11-19T09:40:43.059Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 59,
+  "fields": {
+    "organization": "21b23298-73b9-4676-99ff-11579762386c",
+    "actor": [
+      "ankitamohanty0202323@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "10",
+    "summary": "Registered user ankitamohanty0202323@gmail.com with organization BVCXX CV",
+    "request_id": "",
+    "created_at": "2026-11-19T09:46:01.134Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 60,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T09:48:34.824Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 61,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T09:48:44.928Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 62,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "superadmin@finpilot.ai",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-19T09:54:46.300Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 63,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-19T09:58:11.545Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 64,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "mishra@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "12",
+    "summary": "Registered user mishra@gmail.com",
+    "request_id": "",
+    "created_at": "2026-11-19T11:52:07.134Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 65,
+  "fields": {
+    "organization": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "actor": [
+      "mishra@gmail.com"
+    ],
+    "action": "organization.created",
+    "entity_type": "organization",
+    "entity_id": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "summary": "Created organization poi",
+    "request_id": "",
+    "created_at": "2026-11-19T11:52:44.807Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 66,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "admin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "6",
+    "summary": "User admin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-20T03:01:01.041Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 67,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-20T03:02:02.581Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 68,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-20T05:20:39.805Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 69,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "rituparna@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "13",
+    "summary": "Registered user rituparna@gmail.com",
+    "request_id": "",
+    "created_at": "2026-11-20T06:18:33.886Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 70,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "rituparna@gmail.com"
+    ],
+    "action": "organization.created",
+    "entity_type": "organization",
+    "entity_id": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "summary": "Created organization Boostr",
+    "request_id": "",
+    "created_at": "2026-11-20T06:19:26.997Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 71,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "rituparna@gmail.com"
+    ],
+    "action": "customer.created",
+    "entity_type": "customer",
+    "entity_id": "0fff9eea-8852-4c1d-a56c-0ec50720b7f4",
+    "summary": "Created customer Ankita Mohanty",
+    "request_id": "",
+    "created_at": "2026-11-20T06:22:29.042Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 72,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "rituparna@gmail.com"
+    ],
+    "action": "product.created",
+    "entity_type": "product",
+    "entity_id": "f25290b4-2f40-498a-8527-06a2c44edc56",
+    "summary": "Created product electronic",
+    "request_id": "",
+    "created_at": "2026-11-20T06:23:42.556Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 73,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "rituparna@gmail.com"
+    ],
+    "action": "product.created",
+    "entity_type": "product",
+    "entity_id": "25867cf1-9fad-418b-a40b-47d2887f1d22",
+    "summary": "Created product essentials",
+    "request_id": "",
+    "created_at": "2026-11-20T06:25:38.405Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 74,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "rituparna@gmail.com"
+    ],
+    "action": "payment.recorded",
+    "entity_type": "payment",
+    "entity_id": "0f936723-c3b0-45e1-b022-1ec6f7f1122f",
+    "summary": "Recorded payment of ₹50000.00",
+    "request_id": "",
+    "created_at": "2026-11-20T06:26:48.136Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 75,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "rituparna@gmail.com"
+    ],
+    "action": "invoice.created",
+    "entity_type": "invoice",
+    "entity_id": "b7f5de65-b44e-4665-9be1-6d688a8011f6",
+    "summary": "Created invoice 123",
+    "request_id": "",
+    "created_at": "2026-11-20T06:27:32.091Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 76,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-20T06:30:17.308Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 77,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-20T07:25:42.973Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 78,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-20T08:55:43.491Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 79,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "arjit0202323@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "14",
+    "summary": "Registered user arjit0202323@gmail.com",
+    "request_id": "",
+    "created_at": "2026-11-20T09:26:17.577Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 80,
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "actor": [
+      "arjit0202323@gmail.com"
+    ],
+    "action": "organization.created",
+    "entity_type": "organization",
+    "entity_id": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "summary": "Created organization Netwave",
+    "request_id": "",
+    "created_at": "2026-11-20T09:26:47.592Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 81,
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "actor": [
+      "arjit0202323@gmail.com"
+    ],
+    "action": "customer.created",
+    "entity_type": "customer",
+    "entity_id": "6f594d14-c770-4ef1-91d2-0bc9369181fe",
+    "summary": "Created customer Ankita",
+    "request_id": "",
+    "created_at": "2026-11-20T09:28:08.586Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 82,
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "actor": [
+      "arjit0202323@gmail.com"
+    ],
+    "action": "product.created",
+    "entity_type": "product",
+    "entity_id": "d29f1778-8718-4cd7-b20b-7dc7c8002d58",
+    "summary": "Created product laptop",
+    "request_id": "",
+    "created_at": "2026-11-20T09:28:46.934Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 83,
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "actor": [
+      "arjit0202323@gmail.com"
+    ],
+    "action": "payment.recorded",
+    "entity_type": "payment",
+    "entity_id": "e759a5dd-9f07-4c11-aa0e-9f4b18358fa8",
+    "summary": "Recorded payment of ₹50000.00",
+    "request_id": "",
+    "created_at": "2026-11-20T09:29:21.281Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 84,
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "actor": [
+      "arjit0202323@gmail.com"
+    ],
+    "action": "invoice.created",
+    "entity_type": "invoice",
+    "entity_id": "e6bc793e-1ded-4c6d-81d4-a4283d35ef14",
+    "summary": "Created invoice 2333",
+    "request_id": "",
+    "created_at": "2026-11-20T09:30:01.861Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 85,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-20T09:31:13.942Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 86,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-21T05:18:29.333Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 87,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "auth.register",
+    "entity_type": "user",
+    "entity_id": "15",
+    "summary": "Registered user gorav0202323@gmail.com",
+    "request_id": "",
+    "created_at": "2026-11-21T06:59:36.064Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 88,
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "organization.created",
+    "entity_type": "organization",
+    "entity_id": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "summary": "Created organization iswara tech",
+    "request_id": "",
+    "created_at": "2026-11-21T07:00:13.587Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 89,
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "customer.created",
+    "entity_type": "customer",
+    "entity_id": "91f03c33-9691-4c87-95d3-c6fb9dc12b78",
+    "summary": "Created customer sital nayak",
+    "request_id": "",
+    "created_at": "2026-11-21T07:01:14.768Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 90,
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "product.created",
+    "entity_type": "product",
+    "entity_id": "7be3b20b-7357-493e-b0dc-d646c4ab2a00",
+    "summary": "Created product laptop",
+    "request_id": "",
+    "created_at": "2026-11-21T07:02:02.284Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 91,
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "product.created",
+    "entity_type": "product",
+    "entity_id": "c02db0fb-1c38-433e-a9b8-96aa07c6877f",
+    "summary": "Created product mobile",
+    "request_id": "",
+    "created_at": "2026-11-21T07:02:35.063Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 92,
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "payment.recorded",
+    "entity_type": "payment",
+    "entity_id": "17f258d9-eb77-4ca1-946a-98a1ae7228a3",
+    "summary": "Recorded payment of ₹80000.00",
+    "request_id": "",
+    "created_at": "2026-11-21T07:03:13.656Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 93,
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "invoice.created",
+    "entity_type": "invoice",
+    "entity_id": "2237d978-bc2a-4a83-b747-1732bf390c04",
+    "summary": "Created invoice 2555",
+    "request_id": "",
+    "created_at": "2026-11-21T07:03:57.780Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 94,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-21T07:07:32.263Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 95,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-21T10:00:14.440Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 96,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "org.ai_disabled",
+    "entity_type": "organization",
+    "entity_id": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "summary": "AI disabled for organization by platform admin.",
+    "request_id": "",
+    "created_at": "2026-11-21T10:24:38.556Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 97,
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "org.ai_enabled",
+    "entity_type": "organization",
+    "entity_id": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "summary": "AI enabled for organization by platform admin.",
+    "request_id": "",
+    "created_at": "2026-11-21T10:24:38.875Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 98,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-21T11:11:51.728Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 99,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-23T05:04:40.340Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 100,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-23T06:12:59.587Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 101,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-23T07:11:55.086Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 102,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "superadmin@finpilot.ai",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-23T07:17:09.975Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 103,
+  "fields": {
+    "organization": null,
+    "actor": null,
+    "action": "auth.login_failed",
+    "entity_type": "user",
+    "entity_id": "superadmin@finpilot.ai",
+    "summary": "Failed login attempt",
+    "request_id": "",
+    "created_at": "2026-11-23T07:24:47.101Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 104,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-23T09:17:37.813Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 105,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-24T06:32:33.609Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 106,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "superadmin@finpilot.ai"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "11",
+    "summary": "User superadmin@finpilot.ai signed in",
+    "request_id": "",
+    "created_at": "2026-11-25T05:26:28.819Z"
+  }
+},
+{
+  "model": "core.auditlog",
+  "pk": 107,
+  "fields": {
+    "organization": null,
+    "actor": [
+      "gorav0202323@gmail.com"
+    ],
+    "action": "auth.login",
+    "entity_type": "user",
+    "entity_id": "15",
+    "summary": "User gorav0202323@gmail.com signed in",
+    "request_id": "",
+    "created_at": "2026-11-25T07:10:13.330Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "7bb3fcf0-5971-4ad7-a16c-9fb9a95fa104",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "user": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "session_id": "0e330f2a-97f3-48a3-a8d3-d19fe0c051ee",
+    "task_type": "finance_query",
+    "provider": "none",
+    "model_identifier": "none",
+    "status": "failed",
+    "tool_calls": [],
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "error_category": "llm_unavailable",
+    "created_at": "2026-11-16T10:49:28.043Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "7d5437b1-9555-4c70-af2f-52a852e0d28c",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "user": [
+      "rituparna@gmail.com"
+    ],
+    "session_id": "8e13de37-46c0-4a40-9067-c3ce0aeaa17c",
+    "task_type": "finance_query",
+    "provider": "gemini",
+    "model_identifier": "gemini-3.5-flash-lite",
+    "status": "success",
+    "tool_calls": [
+      "get_receivables_summary"
+    ],
+    "prompt_tokens": 5405,
+    "completion_tokens": 83,
+    "error_category": "",
+    "created_at": "2026-11-20T06:27:48.445Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "84fe3b40-163c-4753-aa55-95484e055985",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "user": [
+      "rituparna@gmail.com"
+    ],
+    "session_id": "08029596-a692-4499-ab76-d297969a7d4a",
+    "task_type": "finance_query",
+    "provider": "none",
+    "model_identifier": "none",
+    "status": "permission_denied",
+    "tool_calls": [],
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "error_category": "organization_ai_disabled",
+    "created_at": "2026-11-21T10:24:38.657Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "9039955e-abc3-4606-84b2-c36563a21ee0",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "user": [
+      "gorav0202323@gmail.com"
+    ],
+    "session_id": "8c1a2158-d2ea-4890-a447-cc84f1597305",
+    "task_type": "finance_query",
+    "provider": "gemini",
+    "model_identifier": "gemini-3.5-flash-lite",
+    "status": "success",
+    "tool_calls": [
+      "get_receivables_summary"
+    ],
+    "prompt_tokens": 5403,
+    "completion_tokens": 83,
+    "error_category": "",
+    "created_at": "2026-11-21T07:04:16.458Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "bbcc5433-e432-4b27-84f6-aa43ec1f22db",
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "user": [
+      "rahul@acme.com"
+    ],
+    "session_id": "ebb1f2a9-1833-44e0-b604-ec56afd7f64e",
+    "task_type": "finance_query",
+    "provider": "gemini",
+    "model_identifier": "gemini-3.5-flash-lite",
+    "status": "success",
+    "tool_calls": [
+      "get_top_overdue_customers",
+      "get_receivables_summary",
+      "query_data"
+    ],
+    "prompt_tokens": 11062,
+    "completion_tokens": 197,
+    "error_category": "",
+    "created_at": "2026-11-21T10:22:38.705Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "e410a1e8-1e12-46c0-ac6a-bab1ca4f7a48",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "user": [
+      "arjit0202323@gmail.com"
+    ],
+    "session_id": "e9a681a2-a651-4766-b7b4-1fb3e150dba3",
+    "task_type": "finance_query",
+    "provider": "gemini",
+    "model_identifier": "gemini-3.5-flash-lite",
+    "status": "success",
+    "tool_calls": [
+      "get_receivables_summary"
+    ],
+    "prompt_tokens": 5405,
+    "completion_tokens": 78,
+    "error_category": "",
+    "created_at": "2026-11-20T09:30:24.977Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "eef0b1d6-e22c-418f-a354-b2a6e690ce78",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "user": [
+      "rituparna@gmail.com"
+    ],
+    "session_id": "fc7f32cf-a0d7-4115-8769-b70101778ae9",
+    "task_type": "finance_query",
+    "provider": "gemini",
+    "model_identifier": "gemini-3.5-flash-lite",
+    "status": "success",
+    "tool_calls": [
+      "get_receivables_summary"
+    ],
+    "prompt_tokens": 5407,
+    "completion_tokens": 85,
+    "error_category": "",
+    "created_at": "2026-11-21T10:22:42.148Z"
+  }
+},
+{
+  "model": "ai_assistant.airun",
+  "pk": "f7fe0269-71be-4fdc-bd98-7af627ee1442",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "user": [
+      "ankitamohanty020@gmail.com"
+    ],
+    "session_id": "a1dc9b0b-f990-47a8-a14d-083ae30b38c7",
+    "task_type": "finance_query",
+    "provider": "none",
+    "model_identifier": "none",
+    "status": "failed",
+    "tool_calls": [],
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "error_category": "llm_unavailable",
+    "created_at": "2026-11-16T11:10:14.201Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "0844aa99-30ca-40ca-ab26-cf3b52a30fdf",
+  "fields": {
+    "organization": "21b23298-73b9-4676-99ff-11579762386c",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-19T09:46:01.111Z",
+    "updated_at": "2026-11-19T09:46:01.111Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "0afc1260-3069-4d92-934c-816523c6ce9d",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-12T09:57:33.141Z",
+    "updated_at": "2026-11-12T09:57:33.141Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "0cffeec1-bfc3-4120-9cfc-ac362b937a9f",
+  "fields": {
+    "organization": "2136795d-847b-41c0-8fdb-7616a8195e79",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-13T10:26:55.833Z",
+    "updated_at": "2026-11-13T10:26:55.833Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "0d7f5653-81a9-4587-927d-7cacd94c02f7",
+  "fields": {
+    "organization": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-19T08:10:54.295Z",
+    "updated_at": "2026-11-19T08:10:54.295Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "0e1a98fa-d440-48c0-9d4c-3e70a67ab77a",
+  "fields": {
+    "organization": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-19T11:52:44.782Z",
+    "updated_at": "2026-11-19T11:52:44.782Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "1c9a93f2-5742-4f25-b9e4-20405a5f1019",
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-13T08:03:25.060Z",
+    "updated_at": "2026-11-13T08:03:25.060Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "1e77c6c8-a361-460c-b11a-144e7505b2ab",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-20T09:26:47.562Z",
+    "updated_at": "2026-11-20T09:26:47.562Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "2448528e-e04a-422b-8a43-185f1845cd51",
+  "fields": {
+    "organization": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-16T05:38:51.086Z",
+    "updated_at": "2026-11-16T05:38:51.086Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "247f48ce-7e46-40d1-9c0b-59d94924f438",
+  "fields": {
+    "organization": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-16T05:38:51.086Z",
+    "updated_at": "2026-11-16T05:38:51.086Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "2af631df-ffe2-41af-afe9-8bd1378e47c8",
+  "fields": {
+    "organization": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-19T08:02:33.526Z",
+    "updated_at": "2026-11-19T08:02:33.526Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "2cf76332-dc42-483e-9701-9624a0274245",
+  "fields": {
+    "organization": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-19T08:02:33.526Z",
+    "updated_at": "2026-11-19T08:02:33.526Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "2f5cf83b-c1c5-4c80-a920-ae691bfdc703",
+  "fields": {
+    "organization": "21b23298-73b9-4676-99ff-11579762386c",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-19T09:46:01.111Z",
+    "updated_at": "2026-11-19T09:46:01.111Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "3156349a-51dd-470d-8cdf-7d7a03000d15",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-21T07:00:13.554Z",
+    "updated_at": "2026-11-21T07:00:13.554Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "35cfac38-ca27-4d16-bb22-10e76b9df708",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-20T09:26:47.562Z",
+    "updated_at": "2026-11-20T09:26:47.562Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "366bd160-4c35-40fd-97f1-fe421515f2f7",
+  "fields": {
+    "organization": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-19T08:10:54.295Z",
+    "updated_at": "2026-11-19T08:10:54.295Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "378e1b57-458c-4a3d-9960-c851343a5272",
+  "fields": {
+    "organization": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-19T08:02:33.526Z",
+    "updated_at": "2026-11-19T08:02:33.526Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "38a9555b-6db0-4766-887d-bb823870e2ab",
+  "fields": {
+    "organization": "21b23298-73b9-4676-99ff-11579762386c",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-19T09:46:01.111Z",
+    "updated_at": "2026-11-19T09:46:01.111Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "3a6e52a0-53f0-41b3-af1c-55783cf505cb",
+  "fields": {
+    "organization": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-19T08:04:47.546Z",
+    "updated_at": "2026-11-19T08:04:47.546Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "3b3827ab-95e6-4ff2-b346-8dae517efda9",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-20T06:19:26.984Z",
+    "updated_at": "2026-11-20T06:19:26.984Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "3c15bb2f-0275-459f-b4c2-5e7a1225042e",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-12T09:57:33.141Z",
+    "updated_at": "2026-11-12T09:57:33.141Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "435c937d-b25d-43c1-be65-e6691f9010c4",
+  "fields": {
+    "organization": "2136795d-847b-41c0-8fdb-7616a8195e79",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-13T10:26:55.833Z",
+    "updated_at": "2026-11-13T10:26:55.833Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "485f73b9-3ca0-415e-b430-d209ea8d31df",
+  "fields": {
+    "organization": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-16T07:32:55.813Z",
+    "updated_at": "2026-11-16T07:32:55.813Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "4f3243da-e58d-4b28-82ad-b1f3b9ed5411",
+  "fields": {
+    "organization": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-19T08:10:54.295Z",
+    "updated_at": "2026-11-19T08:10:54.295Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "5163bbdf-488e-46a6-9ee9-393aae57bf74",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-12T09:57:33.141Z",
+    "updated_at": "2026-11-12T09:57:33.141Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "5236b74b-3f93-46bb-b17e-f1b7ce0bf80b",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-20T09:26:47.562Z",
+    "updated_at": "2026-11-20T09:26:47.562Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "54e7e5d6-3fa2-4455-9aa0-769f5e53dbef",
+  "fields": {
+    "organization": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-19T08:04:47.546Z",
+    "updated_at": "2026-11-19T08:04:47.546Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "55ea6ee4-da35-47f5-8039-c7f0d07793a6",
+  "fields": {
+    "organization": "2136795d-847b-41c0-8fdb-7616a8195e79",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-13T10:26:55.833Z",
+    "updated_at": "2026-11-13T10:26:55.833Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "5f2bf941-3bee-46ae-a21d-aac4a7c02cc8",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-21T07:00:13.554Z",
+    "updated_at": "2026-11-21T07:00:13.554Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "6298dd02-81ed-45e1-aa82-804ff0954971",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-20T09:26:47.562Z",
+    "updated_at": "2026-11-20T09:26:47.562Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "66b73f92-e320-4ce7-a40b-b630c931b8aa",
+  "fields": {
+    "organization": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-19T08:02:33.526Z",
+    "updated_at": "2026-11-19T08:02:33.526Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "681a6320-f517-4573-a47b-f51a6a6d99cc",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-12T09:57:33.141Z",
+    "updated_at": "2026-11-12T09:57:33.141Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "6a17e02f-1fd5-4f8f-b80f-385d3c2d8e7b",
+  "fields": {
+    "organization": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-16T07:32:55.813Z",
+    "updated_at": "2026-11-16T07:32:55.813Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "73695e30-e73a-4fb4-ab96-429e7bae2fbb",
+  "fields": {
+    "organization": "2136795d-847b-41c0-8fdb-7616a8195e79",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-13T10:26:55.833Z",
+    "updated_at": "2026-11-13T10:26:55.833Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "7c35d74a-fcd7-477a-b674-488ef84757a1",
+  "fields": {
+    "organization": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-19T11:52:44.782Z",
+    "updated_at": "2026-11-19T11:52:44.782Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "7d7fa88f-f663-4bc4-b8df-a32ea0046e48",
+  "fields": {
+    "organization": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-19T08:04:47.546Z",
+    "updated_at": "2026-11-19T08:04:47.546Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "839d45c4-2947-4cc3-b884-52edb3c47cef",
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-13T08:03:25.060Z",
+    "updated_at": "2026-11-13T08:03:25.060Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "8a7c6854-af82-42e4-b77e-8b6fe7045d44",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-20T09:26:47.562Z",
+    "updated_at": "2026-11-20T09:26:47.562Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "8b696281-a9bb-4017-a755-5fe054fb5b7f",
+  "fields": {
+    "organization": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-19T08:10:54.295Z",
+    "updated_at": "2026-11-19T08:10:54.295Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "8bf12776-45a5-41e7-8caa-8b087b2e5ffc",
+  "fields": {
+    "organization": "1b9237ae-58ee-42b9-9006-17d8eca2a0db",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-19T08:02:33.526Z",
+    "updated_at": "2026-11-19T08:02:33.526Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "8de8a7a7-e1ab-43bf-b788-e532c296e801",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-21T07:00:13.554Z",
+    "updated_at": "2026-11-21T07:00:13.554Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "956f172d-fd94-46ba-81dd-ba5d86941b04",
+  "fields": {
+    "organization": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-19T11:52:44.782Z",
+    "updated_at": "2026-11-19T11:52:44.782Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "957e41d1-c067-4872-9434-f961e6725c50",
+  "fields": {
+    "organization": "21b23298-73b9-4676-99ff-11579762386c",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-19T09:46:01.111Z",
+    "updated_at": "2026-11-19T09:46:01.111Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "97b86e0a-f741-4bf0-ac5d-aa7fac0b2b20",
+  "fields": {
+    "organization": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-16T05:38:51.086Z",
+    "updated_at": "2026-11-16T05:38:51.086Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "a96498f1-2fc9-417c-aa79-710bd36e6780",
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-13T08:03:25.060Z",
+    "updated_at": "2026-11-13T08:03:25.060Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "aaf40d69-49c4-4c27-9f50-1f2103f47050",
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-13T08:03:25.060Z",
+    "updated_at": "2026-11-13T08:03:25.060Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "ad6d94cb-7b3f-432e-bf97-5ed21fabf1b3",
+  "fields": {
+    "organization": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-16T05:38:51.086Z",
+    "updated_at": "2026-11-16T05:38:51.086Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "b0b218e0-21be-48c4-afe4-f5fa394190e2",
+  "fields": {
+    "organization": "21b23298-73b9-4676-99ff-11579762386c",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-19T09:46:01.111Z",
+    "updated_at": "2026-11-19T09:46:01.111Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "c076b4b6-5627-4d6b-82f8-1d6ff42a159c",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-12T09:57:33.141Z",
+    "updated_at": "2026-11-12T09:57:33.141Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "c3cc717d-0840-4097-abbf-4ea6b0cc8975",
+  "fields": {
+    "organization": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-19T08:04:47.546Z",
+    "updated_at": "2026-11-19T08:04:47.546Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "c6f99765-372d-404e-8893-8f1138ff7ce6",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-21T07:00:13.554Z",
+    "updated_at": "2026-11-21T07:00:13.554Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "c994ccac-3786-4e78-8199-98f030a020b9",
+  "fields": {
+    "organization": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-16T07:32:55.813Z",
+    "updated_at": "2026-11-16T07:32:55.813Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "cde2b72e-9821-430c-9864-3d7a82bf9017",
+  "fields": {
+    "organization": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-19T11:52:44.782Z",
+    "updated_at": "2026-11-19T11:52:44.782Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "cf2a2858-5359-4d42-b697-7e2814947be5",
+  "fields": {
+    "organization": "f9a0d8dc-a293-483e-8d21-48cc4f4f4086",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-19T08:04:47.546Z",
+    "updated_at": "2026-11-19T08:04:47.546Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "d4257920-7602-45f3-b4a7-07c88da783af",
+  "fields": {
+    "organization": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-16T07:32:55.813Z",
+    "updated_at": "2026-11-16T07:32:55.813Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "d4b98cb6-a7cc-444a-b910-94ea0f0346a2",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "18% GST",
+    "rate_bps": 1800,
+    "active": true,
+    "created_at": "2026-11-20T06:19:26.984Z",
+    "updated_at": "2026-11-20T06:19:26.984Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "d5c5a1f0-169c-421a-ae80-f33a1c6d5761",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-21T07:00:13.554Z",
+    "updated_at": "2026-11-21T07:00:13.554Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "d7a251f9-b0a4-460c-9530-1b431d8c312e",
+  "fields": {
+    "organization": "2136795d-847b-41c0-8fdb-7616a8195e79",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-13T10:26:55.833Z",
+    "updated_at": "2026-11-13T10:26:55.833Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "dcb63481-a94c-42ac-acf8-b3e9fccb9d97",
+  "fields": {
+    "organization": "8b5ec494-ad8e-42b7-a5ce-47916298ddc0",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-19T11:52:44.782Z",
+    "updated_at": "2026-11-19T11:52:44.782Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "eb3a25bb-894b-43ce-ae7d-a589827282ec",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-20T06:19:26.984Z",
+    "updated_at": "2026-11-20T06:19:26.984Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "ec7bd32b-369c-4fd3-87d6-d355e9d50b60",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "12% GST",
+    "rate_bps": 1200,
+    "active": true,
+    "created_at": "2026-11-20T06:19:26.984Z",
+    "updated_at": "2026-11-20T06:19:26.984Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "f173fa32-4f89-4818-b012-576d605596d7",
+  "fields": {
+    "organization": "1ff52f0c-3815-457f-ab36-f5416aed0815",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-16T05:38:51.087Z",
+    "updated_at": "2026-11-16T05:38:51.087Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "f31953c2-9791-41ca-8b10-6bfe888c1bbb",
+  "fields": {
+    "organization": "7240d81d-1199-4f7c-bd0a-5cdbfcb6a470",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-19T08:10:54.295Z",
+    "updated_at": "2026-11-19T08:10:54.295Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "f97afeac-d512-4cd2-93b7-6f68a96402c6",
+  "fields": {
+    "organization": "de042d83-8642-40b9-abe3-9f1aae4f28f0",
+    "name": "Nil rate",
+    "rate_bps": 0,
+    "active": true,
+    "created_at": "2026-11-13T08:03:25.060Z",
+    "updated_at": "2026-11-13T08:03:25.060Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "faef97db-b71c-4efc-83c7-ad2644e518d5",
+  "fields": {
+    "organization": "4e3011fe-fe87-4b04-88d3-83c146731fb4",
+    "name": "5% GST",
+    "rate_bps": 500,
+    "active": true,
+    "created_at": "2026-11-16T07:32:55.813Z",
+    "updated_at": "2026-11-16T07:32:55.813Z"
+  }
+},
+{
+  "model": "products.gstrate",
+  "pk": "fce26494-dbe2-4113-af4b-2db0b435da59",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "28% GST",
+    "rate_bps": 2800,
+    "active": true,
+    "created_at": "2026-11-20T06:19:26.984Z",
+    "updated_at": "2026-11-20T06:19:26.984Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": "05461147-b98c-49b6-8416-b9f9961be4c5",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "qweeee",
+    "description": "",
+    "unit": "Nos",
+    "sku": "",
+    "hsn_sac": "465hjuy",
+    "price_minor": 200000000,
+    "default_gst_rate": null,
+    "active": true,
+    "created_at": "2026-11-16T10:58:18.855Z",
+    "updated_at": "2026-11-16T11:06:52.780Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": "25867cf1-9fad-418b-a40b-47d2887f1d22",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "essentials",
+    "description": "",
+    "unit": "Nos",
+    "sku": "",
+    "hsn_sac": "1333",
+    "price_minor": 8000000,
+    "default_gst_rate": "d4b98cb6-a7cc-444a-b910-94ea0f0346a2",
+    "active": true,
+    "created_at": "2026-11-20T06:25:38.405Z",
+    "updated_at": "2026-11-20T06:25:38.405Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": "7be3b20b-7357-493e-b0dc-d646c4ab2a00",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "laptop",
+    "description": "",
+    "unit": "Nos",
+    "sku": "",
+    "hsn_sac": "2333",
+    "price_minor": 4000000,
+    "default_gst_rate": "3156349a-51dd-470d-8cdf-7d7a03000d15",
+    "active": true,
+    "created_at": "2026-11-21T07:02:02.273Z",
+    "updated_at": "2026-11-21T07:02:02.273Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": "c02db0fb-1c38-433e-a9b8-96aa07c6877f",
+  "fields": {
+    "organization": "cea1cea0-43dd-4cd4-8040-cd7d54869ae9",
+    "name": "mobile",
+    "description": "",
+    "unit": "Nos",
+    "sku": "",
+    "hsn_sac": "55555",
+    "price_minor": 700000000,
+    "default_gst_rate": "c6f99765-372d-404e-8893-8f1138ff7ce6",
+    "active": true,
+    "created_at": "2026-11-21T07:02:35.063Z",
+    "updated_at": "2026-11-21T07:02:35.063Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": "d29f1778-8718-4cd7-b20b-7dc7c8002d58",
+  "fields": {
+    "organization": "141bed95-02b0-40dc-8a6e-bc1ef42deb87",
+    "name": "laptop",
+    "description": "",
+    "unit": "Nos",
+    "sku": "",
+    "hsn_sac": "2344",
+    "price_minor": 70000000,
+    "default_gst_rate": "8a7c6854-af82-42e4-b77e-8b6fe7045d44",
+    "active": true,
+    "created_at": "2026-11-20T09:28:46.934Z",
+    "updated_at": "2026-11-20T09:28:46.934Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": "e10774b3-9cca-4086-b0b4-0bd9d2fb9990",
+  "fields": {
+    "organization": "0609ee71-f978-4196-9fac-ce5aa0959629",
+    "name": "laptop",
+    "description": "",
+    "unit": "Nos",
+    "sku": "",
+    "hsn_sac": "98279",
+    "price_minor": 50000000000,
+    "default_gst_rate": null,
+    "active": true,
+    "created_at": "2026-11-16T10:58:51.023Z",
+    "updated_at": "2026-11-16T11:06:39.831Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": "f25290b4-2f40-498a-8527-06a2c44edc56",
+  "fields": {
+    "organization": "3a8d4f82-bfd3-4a85-bfaf-0aa74cf193d2",
+    "name": "electronic",
+    "description": "",
+    "unit": "Nos",
+    "sku": "",
+    "hsn_sac": "566",
+    "price_minor": 5000000,
+    "default_gst_rate": "d4b98cb6-a7cc-444a-b910-94ea0f0346a2",
+    "active": true,
+    "created_at": "2026-11-20T06:23:42.548Z",
+    "updated_at": "2026-11-20T06:23:42.548Z"
+  }
+}
+]

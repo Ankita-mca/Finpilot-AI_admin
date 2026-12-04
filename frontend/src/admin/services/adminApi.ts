@@ -3,7 +3,8 @@
  * Reuses existing CSRF token and session architecture.
  * All methods now call real backend endpoints with no mock fallbacks.
  */
-import type { AdminUser, PlatformActivity, OrganizationRecord, OrganizationStats, OrgStatus } from '../types/admin.types'
+import type { AdminUser, PlatformActivity, OrganizationRecord, OrganizationStats, OrgStatus, OrgFeatureControls } from '../types/admin.types'
+import type { PlatformSettingsState } from './mockDataService'
 
 function getCookie(name: string): string {
   return document.cookie.split('; ').find(x => x.startsWith(name + '='))?.split('=').slice(1).join('=') ?? ''
@@ -339,6 +340,7 @@ export const adminApi = {
         subscription: o.subscription || null,
         usage: o.usage || { usersUsed: 0, usersLimit: 0, invoicesUsed: 0, invoicesLimit: 0, aiTokensUsed: 0, aiTokensLimit: 0 },
         members: o.members || [],
+        features: o.features || undefined,
         auditLogs: o.auditLogs || [],
       }
     } catch {
@@ -364,7 +366,29 @@ export const adminApi = {
   },
 
   toggleOrgAI: async (id: string) => {
-    return request<{ ai_disabled: boolean }>('POST', `/api/v1/admin/orgs/${id}/ai-toggle/`, {})
+    return request<{ ai_disabled: boolean; features?: OrgFeatureControls }>('POST', `/api/v1/admin/orgs/${id}/ai-toggle/`, {})
+  },
+
+  updateOrgFeatures: async (
+    id: string,
+    payload: { aiEnabled?: boolean; remindersEnabled?: boolean; reason?: string }
+  ) => {
+    return request<{ organizationId: string; features: OrgFeatureControls; detail: string }>(
+      'PATCH',
+      `/api/v1/admin/orgs/${id}/features/`,
+      payload
+    )
+  },
+
+  // Global Platform Settings
+  getGlobalSettings: async (): Promise<PlatformSettingsState> => {
+    return request<PlatformSettingsState>('GET', '/api/v1/admin/settings/')
+  },
+
+  updateGlobalSettings: async (
+    payload: Partial<PlatformSettingsState> & { reason?: string }
+  ): Promise<PlatformSettingsState> => {
+    return request<PlatformSettingsState>('PATCH', '/api/v1/admin/settings/', payload)
   },
 
   // Users

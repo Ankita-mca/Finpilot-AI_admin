@@ -8,7 +8,7 @@ class Migration(migrations.Migration):
 
     dependencies = [
         ('core', '0006_add_social_account'),
-        ('reminders', '0001_initial'),
+        ('reminders', '0003_reminderschedule_reminderstep_and_more'),
     ]
 
     operations = [

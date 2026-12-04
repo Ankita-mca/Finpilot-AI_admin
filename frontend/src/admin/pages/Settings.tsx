@@ -1,42 +1,88 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import {
   Settings as SettingsIcon, ShieldAlert, Power, CheckCircle2,
-  Mail, BellRing, UserPlus, AlertTriangle, Save, Sliders, ShieldCheck
+  Mail, BellRing, UserPlus, AlertTriangle, Save, Sliders, ShieldCheck, AlertCircle
 } from 'lucide-react'
 import AdminButton from '../components/AdminButton'
 import AdminConfirmDialog from '../components/AdminConfirmDialog'
+import { adminApi } from '../services/adminApi'
 import { MOCK_SETTINGS, type PlatformSettingsState } from '../services/mockDataService'
 
 export default function Settings() {
   const [settings, setSettings] = useState<PlatformSettingsState>(MOCK_SETTINGS)
+  const [loading, setLoading] = useState(true)
   const [pendingSwitch, setPendingSwitch] = useState<{
     key: keyof PlatformSettingsState
     label: string
     currentValue: boolean
   } | null>(null)
   const [toastMsg, setToastMsg] = useState<string | null>(null)
+  const [errorMsg, setErrorMsg] = useState<string | null>(null)
   const [isSaving, setIsSaving] = useState(false)
 
-  const handleConfirmSwitch = (reason?: string) => {
+  useEffect(() => {
+    let active = true
+    const load = async () => {
+      setLoading(true)
+      setErrorMsg(null)
+      try {
+        const data = await adminApi.getGlobalSettings()
+        if (active) setSettings(data)
+      } catch (err: any) {
+        if (active) setErrorMsg(err?.message || 'Failed to load global settings.')
+      } finally {
+        if (active) setLoading(false)
+      }
+    }
+    load()
+    return () => { active = false }
+  }, [])
+
+  const handleConfirmSwitch = async (reason?: string) => {
     if (!pendingSwitch) return
     const { key, label, currentValue } = pendingSwitch
     const nextVal = !currentValue
-    setSettings((prev) => ({ ...prev, [key]: nextVal }))
-    setPendingSwitch(null)
-    setToastMsg(
-      `Setting "${label}" updated to ${nextVal ? 'ENABLED' : 'DISABLED'}${reason ? ` (Reason: ${reason})` : ''}. (Demo action)`
-    )
-    setTimeout(() => setToastMsg(null), 5000)
+    setIsSaving(true)
+    setErrorMsg(null)
+    try {
+      const updated = await adminApi.updateGlobalSettings({
+        [key]: nextVal,
+        reason,
+      })
+      setSettings(updated)
+      setPendingSwitch(null)
+      setToastMsg(
+        `Setting "${label}" updated to ${nextVal ? 'ENABLED' : 'DISABLED'}${reason ? ` (Reason: ${reason})` : ''}.`
+      )
+      setTimeout(() => setToastMsg(null), 5000)
+    } catch (err: any) {
+      setErrorMsg(err?.message || `Failed to update "${label}".`)
+      setPendingSwitch(null)
+    } finally {
+      setIsSaving(false)
+    }
   }
 
-  const handleSaveConfig = (e: React.FormEvent) => {
+  const handleSaveConfig = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsSaving(true)
-    setTimeout(() => {
-      setIsSaving(false)
-      setToastMsg('Platform configuration parameters updated successfully. (Demo action)')
+    setErrorMsg(null)
+    try {
+      const updated = await adminApi.updateGlobalSettings({
+        defaultTrialDays: settings.defaultTrialDays,
+        aiDailyRateLimitPerOrg: settings.aiDailyRateLimitPerOrg,
+        sessionTimeoutMinutes: settings.sessionTimeoutMinutes,
+        maintenanceMode: settings.maintenanceMode,
+        maintenanceBannerText: settings.maintenanceBannerText,
+      })
+      setSettings(updated)
+      setToastMsg('Platform configuration parameters updated successfully.')
       setTimeout(() => setToastMsg(null), 4000)
-    }, 600)
+    } catch (err: any) {
+      setErrorMsg(err?.message || 'Failed to save platform configuration.')
+    } finally {
+      setIsSaving(false)
+    }
   }
 
   return (
@@ -55,6 +101,19 @@ export default function Settings() {
         <div className="admin-alert admin-alert-info">
           <CheckCircle2 size={16} className="text-success" />
           <span>{toastMsg}</span>
+        </div>
+      )}
+
+      {errorMsg && (
+        <div className="admin-alert admin-alert-danger" style={{ marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.75rem 1rem', background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '8px', color: '#991b1b', fontSize: '0.85rem' }}>
+          <AlertCircle size={16} />
+          <span>{errorMsg}</span>
+        </div>
+      )}
+
+      {loading && (
+        <div className="admin-card" style={{ padding: '1.5rem', textAlign: 'center', color: '#64748b' }}>
+          Loading global platform settings...
         </div>
       )}
 

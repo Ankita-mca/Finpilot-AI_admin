@@ -2,13 +2,14 @@ import { useState, useEffect } from 'react'
 import {
   Building2, Users, FileText, CheckCircle2, BellRing,
   ArrowLeft, Copy, Check, Clock, ShieldCheck, ShieldAlert,
-  Server, Calendar, MapPin, Globe, CreditCard, Edit, AlertCircle, Phone, Home
+  Server, Calendar, MapPin, Globe, CreditCard, Edit, AlertCircle, Phone, Home, Sparkles
 } from 'lucide-react'
 import AdminBreadcrumb from '../components/AdminBreadcrumb'
 import AdminStatCard from '../components/AdminStatCard'
 import StatusBadge from '../components/StatusBadge'
 import AdminButton from '../components/AdminButton'
 import AdminModal from '../components/AdminModal'
+import AdminConfirmDialog from '../components/AdminConfirmDialog'
 import { adminApi } from '../services/adminApi'
 import type { OrganizationRecord } from '../types/admin.types'
 
@@ -27,6 +28,16 @@ export default function OrganizationDetail({ id, onBack }: OrganizationDetailPro
   const [isSaving, setIsSaving] = useState(false)
   const [saveSuccessMsg, setSaveSuccessMsg] = useState<string | null>(null)
   const [saveErrorMsg, setSaveErrorMsg] = useState<string | null>(null)
+
+  // Feature Controls state
+  const [featureSuccessMsg, setFeatureSuccessMsg] = useState<string | null>(null)
+  const [featureErrorMsg, setFeatureErrorMsg] = useState<string | null>(null)
+  const [isUpdatingFeature, setIsUpdatingFeature] = useState(false)
+  const [pendingFeatureConfirm, setPendingFeatureConfirm] = useState<{
+    feature: 'ai' | 'reminders'
+    label: string
+    targetEnabled: boolean
+  } | null>(null)
 
   const [formName, setFormName] = useState('')
   const [formLegalName, setFormLegalName] = useState('')
@@ -103,6 +114,49 @@ export default function OrganizationDetail({ id, onBack }: OrganizationDetailPro
       setCopiedId(true)
       setTimeout(() => setCopiedId(false), 2000)
     }
+  }
+
+  const applyFeatureUpdate = async (
+    feature: 'ai' | 'reminders',
+    label: string,
+    targetEnabled: boolean,
+    reason?: string
+  ) => {
+    if (!org) return
+    setIsUpdatingFeature(true)
+    setFeatureErrorMsg(null)
+    setFeatureSuccessMsg(null)
+    try {
+      const payload =
+        feature === 'ai'
+          ? { aiEnabled: targetEnabled, reason }
+          : { remindersEnabled: targetEnabled, reason }
+      const res = await adminApi.updateOrgFeatures(org.id, payload)
+      setOrg((prev) => (prev ? { ...prev, features: res.features } : prev))
+      setFeatureSuccessMsg(
+        `${label} has been ${targetEnabled ? 'ENABLED' : 'DISABLED'} for ${org.name}.`
+      )
+      setTimeout(() => setFeatureSuccessMsg(null), 5000)
+    } catch (err: any) {
+      setFeatureErrorMsg(err?.message || `Failed to update ${label} setting.`)
+    } finally {
+      setIsUpdatingFeature(false)
+      setPendingFeatureConfirm(null)
+    }
+  }
+
+  const handleFeatureToggleClick = (
+    feature: 'ai' | 'reminders',
+    label: string,
+    currentlyEnabled: boolean
+  ) => {
+    const targetEnabled = !currentlyEnabled
+    if (!targetEnabled) {
+      // Require confirmation before disabling an organization's feature
+      setPendingFeatureConfirm({ feature, label, targetEnabled })
+      return
+    }
+    applyFeatureUpdate(feature, label, true)
   }
 
   if (loading) {
@@ -360,6 +414,155 @@ export default function OrganizationDetail({ id, onBack }: OrganizationDetailPro
         </section>
       </div>
 
+      {/* Organization Feature Controls Section */}
+      <section className="admin-card">
+        <div className="admin-card-header">
+          <div>
+            <h3 className="admin-card-title">Feature Controls</h3>
+            <p className="admin-card-subtitle">
+              Organization-level access overrides. Effective access requires both Global and Organization settings to be ON.
+            </p>
+          </div>
+          <span className="admin-data-pill">Super Admin Controls</span>
+        </div>
+
+        {featureSuccessMsg && (
+          <div className="admin-alert admin-alert-info" style={{ marginBottom: '1rem' }}>
+            <CheckCircle2 size={16} className="text-success" />
+            <span>{featureSuccessMsg}</span>
+          </div>
+        )}
+
+        {featureErrorMsg && (
+          <div
+            className="admin-alert"
+            style={{
+              marginBottom: '1rem',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.5rem',
+              padding: '0.75rem 1rem',
+              background: '#fef2f2',
+              border: '1px solid #fecaca',
+              borderRadius: '8px',
+              color: '#991b1b',
+              fontSize: '0.85rem',
+            }}
+          >
+            <AlertCircle size={16} />
+            <span>{featureErrorMsg}</span>
+          </div>
+        )}
+
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+          {/* AI Assistant Control */}
+          {(() => {
+            const globalAiOn = org.features?.globalAiEnabled ?? true
+            const orgAiOn = org.features?.orgAiEnabled ?? true
+            const effectiveAiOn = globalAiOn && orgAiOn
+            return (
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  gap: '1rem',
+                  padding: '1rem',
+                  background: '#f8fafc',
+                  borderRadius: '8px',
+                  border: '1px solid #e2e8f0',
+                }}
+              >
+                <div>
+                  <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#0f172a', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                    <Sparkles size={16} className={effectiveAiOn ? 'text-success' : 'text-danger'} />
+                    <span>AI Assistant</span>
+                    <span className={`admin-badge ${orgAiOn ? 'admin-badge-active' : 'admin-badge-suspended'}`}>
+                      Org: {orgAiOn ? 'ON' : 'OFF'}
+                    </span>
+                    <span className={`admin-badge ${effectiveAiOn ? 'admin-badge-active' : 'admin-badge-suspended'}`}>
+                      Effective: {effectiveAiOn ? 'Access Allowed' : 'Access Denied'}
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.8rem', color: '#64748b', marginTop: '0.3rem' }}>
+                    Controls conversational finance assistant queries for {org.name}.
+                  </div>
+                  {!globalAiOn && (
+                    <div style={{ fontSize: '0.78rem', color: '#b45309', marginTop: '0.35rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                      <ShieldAlert size={14} />
+                      <span>
+                        Unavailable due to Global AI restriction. Your organization preference ({orgAiOn ? 'ON' : 'OFF'}) is preserved and will apply when global access is restored.
+                      </span>
+                    </div>
+                  )}
+                </div>
+                <AdminButton
+                  variant={orgAiOn ? 'danger' : 'primary'}
+                  size="sm"
+                  disabled={isUpdatingFeature}
+                  onClick={() => handleFeatureToggleClick('ai', 'AI Assistant', orgAiOn)}
+                >
+                  {orgAiOn ? 'Disable AI' : 'Enable AI'}
+                </AdminButton>
+              </div>
+            )
+          })()}
+
+          {/* Reminders Control */}
+          {(() => {
+            const globalRemindersOn = org.features?.globalRemindersEnabled ?? true
+            const orgRemindersOn = org.features?.orgRemindersEnabled ?? true
+            const effectiveRemindersOn = globalRemindersOn && orgRemindersOn
+            return (
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  gap: '1rem',
+                  padding: '1rem',
+                  background: '#f8fafc',
+                  borderRadius: '8px',
+                  border: '1px solid #e2e8f0',
+                }}
+              >
+                <div>
+                  <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#0f172a', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                    <BellRing size={16} className={effectiveRemindersOn ? 'text-success' : 'text-danger'} />
+                    <span>Reminders</span>
+                    <span className={`admin-badge ${orgRemindersOn ? 'admin-badge-active' : 'admin-badge-suspended'}`}>
+                      Org: {orgRemindersOn ? 'ON' : 'OFF'}
+                    </span>
+                    <span className={`admin-badge ${effectiveRemindersOn ? 'admin-badge-active' : 'admin-badge-suspended'}`}>
+                      Effective: {effectiveRemindersOn ? 'Access Allowed' : 'Access Denied'}
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.8rem', color: '#64748b', marginTop: '0.3rem' }}>
+                    Controls reminder schedules, jobs, and automated payment follow-ups for {org.name}.
+                  </div>
+                  {!globalRemindersOn && (
+                    <div style={{ fontSize: '0.78rem', color: '#b45309', marginTop: '0.35rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                      <ShieldAlert size={14} />
+                      <span>
+                        Unavailable due to Global Reminders restriction. Your organization preference ({orgRemindersOn ? 'ON' : 'OFF'}) is preserved and will apply when global access is restored.
+                      </span>
+                    </div>
+                  )}
+                </div>
+                <AdminButton
+                  variant={orgRemindersOn ? 'danger' : 'primary'}
+                  size="sm"
+                  disabled={isUpdatingFeature}
+                  onClick={() => handleFeatureToggleClick('reminders', 'Reminders', orgRemindersOn)}
+                >
+                  {orgRemindersOn ? 'Disable Reminders' : 'Enable Reminders'}
+                </AdminButton>
+              </div>
+            )
+          })()}
+        </div>
+      </section>
+
       {/* Organization Members Section */}
       <section className="admin-card">
         <div className="admin-card-header">
@@ -575,6 +778,34 @@ export default function OrganizationDetail({ id, onBack }: OrganizationDetailPro
             </div>
           </form>
         </AdminModal>
+      )}
+
+      {/* Confirm Disabling Organization Feature */}
+      {pendingFeatureConfirm && (
+        <AdminConfirmDialog
+          isOpen={true}
+          onClose={() => setPendingFeatureConfirm(null)}
+          title={`Disable ${pendingFeatureConfirm.label} for ${org.name}`}
+          isDanger={true}
+          confirmLabel={`Disable ${pendingFeatureConfirm.label}`}
+          description={`Are you sure you want to disable ${pendingFeatureConfirm.label} for "${org.name}"? Tenant users in this organization will immediately lose access.`}
+          targetDetails={[
+            { label: 'Organization', value: org.name },
+            { label: 'Feature', value: pendingFeatureConfirm.label },
+            { label: 'Target State', value: 'Disabled (OFF)' },
+          ]}
+          requireReason={false}
+          reasonLabel="Reason (Optional)"
+          reasonPlaceholder="e.g. Tenant request, compliance hold, or troubleshooting..."
+          onConfirm={(reason) =>
+            applyFeatureUpdate(
+              pendingFeatureConfirm.feature,
+              pendingFeatureConfirm.label,
+              pendingFeatureConfirm.targetEnabled,
+              reason
+            )
+          }
+        />
       )}
     </div>
   )

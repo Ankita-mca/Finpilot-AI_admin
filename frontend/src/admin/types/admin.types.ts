@@ -46,6 +46,15 @@ export interface OrganizationMember {
   joinedAt: string
 }
 
+export interface OrgFeatureControls {
+  globalAiEnabled: boolean
+  globalRemindersEnabled: boolean
+  orgAiEnabled: boolean
+  orgRemindersEnabled: boolean
+  effectiveAiEnabled: boolean
+  effectiveRemindersEnabled: boolean
+}
+
 export interface OrganizationRecord {
   id: string
   name: string
@@ -91,6 +100,8 @@ export interface OrganizationRecord {
   }
 
   members?: OrganizationMember[]
+
+  features?: OrgFeatureControls
 
   auditLogs?: {
     id: string

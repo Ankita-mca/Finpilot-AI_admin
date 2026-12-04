@@ -7,6 +7,8 @@ from .views import (
     org_detail,
     org_suspend,
     org_ai_toggle,
+    org_features_update,
+    platform_settings_view,
     user_list,
     user_toggle_status,
     user_update,
@@ -33,6 +35,10 @@ urlpatterns = [
     path("admin/orgs/<uuid:org_id>/", org_detail),
     path("admin/orgs/<uuid:org_id>/suspend/", org_suspend),
     path("admin/orgs/<uuid:org_id>/ai-toggle/", org_ai_toggle),
+    path("admin/orgs/<uuid:org_id>/features/", org_features_update),
+
+    # Global Settings
+    path("admin/settings/", platform_settings_view),
 
     # Users
     path("admin/users/", user_list),

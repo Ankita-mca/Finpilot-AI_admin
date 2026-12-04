@@ -1,12 +1,17 @@
-# Placeholder — not yet implemented
-# Platform Admin permission classes
-#
-# These will replace the primitive IsStaffPermission (user.is_staff check)
-# with role-based permission classes once PlatformStaff model is created.
-#
-# Planned classes:
-#   class IsSuperAdmin(BasePermission): ...
-#   class IsPlatformAdmin(BasePermission): ...
-#   class IsSupportAgent(BasePermission): ...
-#   class IsAnalyst(BasePermission): ...
+"""
+Platform Admin permission classes.
+"""
+from rest_framework.permissions import BasePermission
 
+
+class IsSuperAdminPermission(BasePermission):
+    """
+    Allows access only to authenticated Super Admin users (is_superuser=True).
+    """
+
+    def has_permission(self, request, view):
+        return bool(
+            request.user
+            and request.user.is_authenticated
+            and request.user.is_superuser
+        )

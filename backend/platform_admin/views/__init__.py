@@ -13,11 +13,14 @@ from rest_framework.decorators import api_view, permission_classes
 from rest_framework.response import Response
 
 from django.core.cache import cache
+from core.features import evaluate_org_features
 from core.models import Organization, Membership, AuditLog
 from subscriptions.models import Subscription, Plan
 from reminders.models import ReminderJob, ReminderSchedule
 from ai_assistant.models import AIRun
 
+from ..models import PlatformSettings
+from ..permissions import IsSuperAdminPermission
 from .auth_views import admin_me, admin_logout  # noqa: F401
 
 User = get_user_model()
@@ -274,6 +277,7 @@ def org_detail(request, org_id):
             "invoices": o.invoices.count(),
             "totalUsers": len(members),
         },
+        "features": evaluate_org_features(o),
         "isLiveApiData": True,
     })
 
@@ -313,7 +317,7 @@ def org_suspend(request, org_id):
 
 
 @api_view(["POST"])
-@permission_classes([permissions.IsAuthenticated, IsStaffPermission])
+@permission_classes([permissions.IsAuthenticated, IsSuperAdminPermission])
 def org_ai_toggle(request, org_id):
     try:
         o = Organization.objects.get(pk=org_id)
@@ -335,7 +339,121 @@ def org_ai_toggle(request, org_id):
         summary=f"AI {'disabled' if o.ai_disabled else 'enabled'} for organization by platform admin.",
     )
 
-    return Response({"ai_disabled": o.ai_disabled})
+    return Response({"ai_disabled": o.ai_disabled, "features": evaluate_org_features(o)})
+
+
+@api_view(["PATCH"])
+@permission_classes([permissions.IsAuthenticated, IsSuperAdminPermission])
+def org_features_update(request, org_id):
+    """Update per-organization AI Assistant and Reminders feature controls."""
+    try:
+        o = Organization.objects.get(pk=org_id)
+    except Organization.DoesNotExist:
+        return Response({"detail": "Organization not found."}, status=status.HTTP_404_NOT_FOUND)
+
+    updated_fields = []
+    audit_events = []
+
+    if "aiEnabled" in request.data:
+        ai_enabled = request.data.get("aiEnabled")
+        if not isinstance(ai_enabled, bool):
+            return Response({"detail": "aiEnabled must be a boolean."}, status=status.HTTP_400_BAD_REQUEST)
+        new_ai_disabled = not ai_enabled
+        if o.ai_disabled != new_ai_disabled:
+            o.ai_disabled = new_ai_disabled
+            updated_fields.append("ai_disabled")
+            audit_events.append((
+                "org.ai_enabled" if ai_enabled else "org.ai_disabled",
+                f"AI Assistant {'enabled' if ai_enabled else 'disabled'} for organization '{o.name}' by Super Admin.",
+            ))
+
+    if "remindersEnabled" in request.data:
+        reminders_enabled = request.data.get("remindersEnabled")
+        if not isinstance(reminders_enabled, bool):
+            return Response({"detail": "remindersEnabled must be a boolean."}, status=status.HTTP_400_BAD_REQUEST)
+        new_reminders_disabled = not reminders_enabled
+        if o.reminders_disabled != new_reminders_disabled:
+            o.reminders_disabled = new_reminders_disabled
+            updated_fields.append("reminders_disabled")
+            audit_events.append((
+                "org.reminders_enabled" if reminders_enabled else "org.reminders_disabled",
+                f"Reminders {'enabled' if reminders_enabled else 'disabled'} for organization '{o.name}' by Super Admin.",
+            ))
+
+    reason = str(request.data.get("reason", "")).strip()
+    if updated_fields:
+        updated_fields.append("updated_at")
+        o.save(update_fields=updated_fields)
+        for action_name, summary in audit_events:
+            if reason:
+                summary = f"{summary} Reason: {reason}"
+            AuditLog.objects.create(
+                organization=o,
+                actor=request.user,
+                action=action_name,
+                entity_type="organization",
+                entity_id=str(o.id),
+                summary=summary,
+            )
+
+    return Response({
+        "organizationId": str(o.id),
+        "features": evaluate_org_features(o),
+        "detail": "Organization feature controls updated.",
+    })
+
+
+@api_view(["GET", "PATCH"])
+@permission_classes([permissions.IsAuthenticated, IsSuperAdminPermission])
+def platform_settings_view(request):
+    """Read or update singleton Global PlatformSettings (Super Admin only)."""
+    ps = PlatformSettings.get_solo()
+
+    if request.method == "GET":
+        return Response(ps.to_dict())
+
+    field_map = {
+        "globalAiEnabled": ("global_ai_enabled", bool),
+        "globalEmailEnabled": ("global_email_enabled", bool),
+        "automaticRemindersEnabled": ("global_reminders_enabled", bool),
+        "newSignupsEnabled": ("new_signups_enabled", bool),
+        "maintenanceMode": ("maintenance_mode", bool),
+        "maintenanceBannerText": ("maintenance_banner_text", str),
+        "defaultTrialDays": ("default_trial_days", int),
+        "aiDailyRateLimitPerOrg": ("ai_daily_rate_limit_per_org", int),
+        "sessionTimeoutMinutes": ("session_timeout_minutes", int),
+    }
+
+    changed = []
+    for api_key, (model_field, expected_type) in field_map.items():
+        if api_key in request.data:
+            val = request.data.get(api_key)
+            if expected_type is bool and not isinstance(val, bool):
+                return Response({"detail": f"{api_key} must be a boolean."}, status=status.HTTP_400_BAD_REQUEST)
+            if expected_type is int and (isinstance(val, bool) or not isinstance(val, int)):
+                return Response({"detail": f"{api_key} must be an integer."}, status=status.HTTP_400_BAD_REQUEST)
+            if expected_type is str and not isinstance(val, str):
+                return Response({"detail": f"{api_key} must be a string."}, status=status.HTTP_400_BAD_REQUEST)
+            if getattr(ps, model_field) != val:
+                setattr(ps, model_field, val)
+                changed.append(f"{api_key}={val}")
+
+    if changed:
+        ps.updated_by = request.user
+        ps.save()
+        reason = str(request.data.get("reason", "")).strip()
+        summary = f"Global platform settings updated: {', '.join(changed)}"
+        if reason:
+            summary += f" (Reason: {reason})"
+        AuditLog.objects.create(
+            actor=request.user,
+            action="platform.settings_updated",
+            entity_type="system",
+            entity_id="platform_settings",
+            summary=summary,
+        )
+
+    return Response(ps.to_dict())
 
 
 # ---------------------------------------------------------------------------
@@ -882,7 +1000,7 @@ def reminders_overview(request):
             "failedJobs": o_failed,
             "totalJobs": o_total,
             "successRate": success_rate,
-            "status": "paused" if (o.status == Organization.Status.SUSPENDED or (total_scheds > 0 and active_scheds == 0)) else "active",
+            "status": "paused" if (o.status == Organization.Status.SUSPENDED or getattr(o, "reminders_disabled", False) or (total_scheds > 0 and active_scheds == 0)) else "active",
         })
 
     channel_breakdown = [
@@ -891,7 +1009,7 @@ def reminders_overview(request):
         {"channel": "SMS", "sent": sms_sent, "failed": sms_failed},
     ]
 
-    auto_reminders_active = not cache.get("global_reminders_paused", False)
+    auto_reminders_active = PlatformSettings.get_solo().global_reminders_enabled
 
     return Response({
         "totalJobs": total_jobs,
@@ -919,15 +1037,16 @@ def reminders_overview(request):
 
 
 @api_view(["POST"])
-@permission_classes([permissions.IsAuthenticated, IsStaffPermission])
+@permission_classes([permissions.IsAuthenticated, IsSuperAdminPermission])
 def reminder_toggle_auto(request):
-    current = cache.get("global_reminders_paused", False)
-    new_state = not current
-    cache.set("global_reminders_paused", new_state, timeout=None)
+    ps = PlatformSettings.get_solo()
+    ps.global_reminders_enabled = not ps.global_reminders_enabled
+    ps.updated_by = request.user
+    ps.save(update_fields=["global_reminders_enabled", "updated_by", "updated_at"])
 
-    status_label = "paused" if new_state else "resumed"
+    status_label = "resumed" if ps.global_reminders_enabled else "paused"
     reason = request.data.get("reason", "")
-    summary = f"Automatic payment reminders globally {status_label} by platform admin."
+    summary = f"Automatic payment reminders globally {status_label} by Super Admin."
     if reason:
         summary += f" Reason: {reason}"
 
@@ -940,13 +1059,13 @@ def reminder_toggle_auto(request):
     )
 
     return Response({
-        "automaticRemindersActive": not new_state,
+        "automaticRemindersActive": ps.global_reminders_enabled,
         "detail": f"Automatic reminder cron execution has been {status_label}.",
     })
 
 
 @api_view(["POST"])
-@permission_classes([permissions.IsAuthenticated, IsStaffPermission])
+@permission_classes([permissions.IsAuthenticated, IsSuperAdminPermission])
 def reminder_toggle_org(request, org_id):
     try:
         org = Organization.objects.get(pk=org_id)
@@ -956,19 +1075,18 @@ def reminder_toggle_org(request, org_id):
     action = request.data.get("action", "toggle")
     reason = request.data.get("reason", "")
 
-    any_enabled = org.reminder_schedules.filter(enabled=True).exists()
-
     if action == "pause":
-        new_enabled = False
+        new_disabled = True
     elif action == "resume":
-        new_enabled = True
+        new_disabled = False
     else:
-        new_enabled = not any_enabled
+        new_disabled = not org.reminders_disabled
 
-    org.reminder_schedules.update(enabled=new_enabled)
-    new_status = "active" if new_enabled else "paused"
+    org.reminders_disabled = new_disabled
+    org.save(update_fields=["reminders_disabled", "updated_at"])
+    new_status = "paused" if new_disabled else "active"
 
-    summary = f"Reminder schedules for organization '{org.name}' {new_status} by platform admin."
+    summary = f"Reminders for organization '{org.name}' {new_status} by Super Admin."
     if reason:
         summary += f" Reason: {reason}"
 
@@ -984,6 +1102,7 @@ def reminder_toggle_org(request, org_id):
     return Response({
         "organizationId": str(org.id),
         "status": new_status,
+        "features": evaluate_org_features(org),
         "detail": f"Reminders for {org.name} are now {new_status}.",
     })
 

@@ -99,7 +99,11 @@ def reschedule_invoice_reminders(invoice, old_schedule_id=None):
             schedule_id=old_schedule_id,
             status__in=["proposed", "scheduled"],
         ).update(status=ReminderJob.Status.REJECTED, block_reason="Schedule changed on invoice")
-    
+
+    from core.features import is_reminders_enabled_for_org
+    if not is_reminders_enabled_for_org(invoice.organization):
+        return
+
     # Determine current schedule
     schedule = get_schedule_for_invoice(invoice)
     if schedule is None:
@@ -218,8 +222,15 @@ def schedule_step_reminders():
     
     logger.info(f"[schedule_step_reminders] Starting reminder scheduling run for {today}")
 
-    # Process all organizations with enabled schedules
+    from core.features import get_global_feature_flags
+    _, global_reminders_enabled = get_global_feature_flags()
+    if not global_reminders_enabled:
+        logger.info("[schedule_step_reminders] Global reminders disabled; skipping run.")
+        return {"scheduled": 0, "blocked": 0, "skipped_global": True}
+
+    # Process all organizations with enabled schedules and reminders not disabled
     orgs_with_schedules = Organization.objects.filter(
+        reminders_disabled=False,
         reminder_schedules__enabled=True,
         reminder_schedules__archived=False
     ).distinct()

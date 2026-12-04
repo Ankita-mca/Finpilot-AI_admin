@@ -1,4 +1,4 @@
-﻿"""
+"""
 Views for the new ReminderSchedule and ReminderStep system.
 """
 from django.db import transaction
@@ -12,6 +12,7 @@ from core.models import AuditLog
 from core.permissions import HasOrganizationAccess, FINANCE_ROLES
 
 from .models import ReminderSchedule, ReminderStep, ReminderJob, ReminderTemplate
+from .permissions import HasRemindersAccess
 from .schedule_serializers import (
     ReminderScheduleSerializer, ReminderStepSerializer,
     EnhancedReminderJobSerializer, ReminderJobApprovalSerializer,
@@ -21,7 +22,7 @@ from .schedule_serializers import (
 
 class ReminderScheduleViewSet(viewsets.ModelViewSet):
     serializer_class = ReminderScheduleSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     http_method_names = ["get", "post", "put", "patch", "head", "options", "delete"]
 
     def get_queryset(self):
@@ -308,7 +309,7 @@ class ReminderScheduleViewSet(viewsets.ModelViewSet):
 
 class ReminderStepViewSet(viewsets.ModelViewSet):
     serializer_class = ReminderStepSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     http_method_names = ["get", "post", "put", "patch", "head", "options", "delete"]
 
     def get_queryset(self):
@@ -402,7 +403,7 @@ class EnhancedReminderJobViewSet(viewsets.ReadOnlyModelViewSet):
     Use ?include_preview=true to get email HTML in responses.
     """
     serializer_class = EnhancedReminderJobSerializer
-    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess]
+    permission_classes = [permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess]
     filterset_fields = {
         "status": ["exact", "in"],
         "invoice": ["exact"],

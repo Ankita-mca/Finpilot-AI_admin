@@ -30,6 +30,7 @@ class Organization(models.Model):
     billing_address = models.TextField(blank=True)
     status = models.CharField(max_length=16, choices=Status.choices, default=Status.ACTIVE)
     ai_disabled = models.BooleanField(default=False)
+    reminders_disabled = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True, null=True)
 

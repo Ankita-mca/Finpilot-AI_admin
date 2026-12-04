@@ -59,6 +59,16 @@ def dispatch_reminder_email(self, job_id: str):
     if inv.status == "void":
         block("Invoice has been voided.")
         return
+
+    from core.features import get_global_feature_flags
+    _, global_reminders_enabled = get_global_feature_flags()
+    if not global_reminders_enabled:
+        block("Reminders are globally disabled by the platform administrator.")
+        return
+    if getattr(org, "reminders_disabled", False):
+        block("Reminders have been disabled for this organization.")
+        return
+
     if not schedule.enabled:
         block("Reminder schedule has been disabled.")
         return

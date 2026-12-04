@@ -31,7 +31,15 @@ def schedule_reminders():
     blocked_count = 0
     logger.info(f"[schedule_reminders] Starting reminder scheduling run for {today}")
 
-    for policy in ReminderPolicy.objects.filter(enabled=True).select_related(
+    from core.features import get_global_feature_flags
+    _, global_reminders_enabled = get_global_feature_flags()
+    if not global_reminders_enabled:
+        logger.info("[schedule_reminders] Global reminders disabled; skipping run.")
+        return {"scheduled": 0, "blocked": 0, "skipped_global": True}
+
+    for policy in ReminderPolicy.objects.filter(
+        enabled=True, organization__reminders_disabled=False
+    ).select_related(
         "organization", "template"
     ):
         org = policy.organization

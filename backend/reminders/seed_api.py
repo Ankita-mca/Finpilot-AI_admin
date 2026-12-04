@@ -10,6 +10,7 @@ from django.db import transaction
 from core.permissions import HasOrganizationAccess, FINANCE_ROLES
 from core.models import AuditLog
 from .models import ReminderTemplate, ReminderSchedule, ReminderStep
+from .permissions import HasRemindersAccess
 
 
 DEFAULT_TEMPLATES = [
@@ -41,7 +42,7 @@ DEFAULT_TEMPLATES = [
 
 
 @api_view(["POST"])
-@permission_classes([permissions.IsAuthenticated, HasOrganizationAccess])
+@permission_classes([permissions.IsAuthenticated, HasOrganizationAccess, HasRemindersAccess])
 def seed_default_reminder_setup(request):
     """
     Seed default reminder templates and create a 4-step payment reminder schedule.
