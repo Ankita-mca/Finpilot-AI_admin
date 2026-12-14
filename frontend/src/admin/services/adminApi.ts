@@ -128,6 +128,7 @@ export interface AuditLogRecord {
   entityType: string
   entityId: string
   summary: string
+  requestId: string
   createdAt: string
 }
 

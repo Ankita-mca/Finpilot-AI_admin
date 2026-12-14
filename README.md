@@ -112,7 +112,7 @@ The following user accounts exist in the local database. Use any of these to sig
 > **Passwords are not stored in plain text.** If you don't remember a password, reset it with:
 > ```powershell
 > cd backend
-> ..\.venv\Scripts\Activate.ps1
+> ..\..venv\Scripts\Activate.ps1
 > python manage.py changepassword <email>
 > ```
 

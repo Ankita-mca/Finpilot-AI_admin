@@ -425,6 +425,13 @@ class AuditLog(models.Model):
             models.Index(fields=["entity_type", "entity_id"]),
         ]
 
+    def save(self, *args, **kwargs):
+        if not self.request_id:
+            from core.middleware import get_current_request_id
+
+            self.request_id = get_current_request_id() or ""
+        super().save(*args, **kwargs)
+
     def __str__(self):
         return f"{self.action} on {self.entity_type} {self.entity_id}"
 

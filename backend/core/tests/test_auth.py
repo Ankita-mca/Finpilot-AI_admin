@@ -132,6 +132,21 @@ class TestLogin:
         assert res.status_code == 200
         assert res.json()["detail"] == "Signed in"
 
+    def test_login_audit_log_has_matching_request_id(self, db, user_and_org):
+        user, org = user_and_org
+        from django.test import Client
+        c = Client()
+        res = c.post(
+            "/api/v1/auth/login/",
+            data={"username": "logout_test@example.com", "password": "TestPass1!"},
+            content_type="application/json",
+        )
+        assert res.status_code == 200
+        header_request_id = res.headers.get("X-Request-ID", "")
+        assert header_request_id
+        log = AuditLog.objects.filter(action="auth.login", actor=user).latest("created_at")
+        assert log.request_id == header_request_id
+
     def test_login_with_wrong_password(self, db, user_and_org):
         from django.test import Client
         c = Client()

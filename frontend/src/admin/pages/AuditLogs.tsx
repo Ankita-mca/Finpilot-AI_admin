@@ -1,37 +1,108 @@
-import React, { useState, useMemo } from 'react'
+import React, { useState, useMemo, useEffect, useCallback } from 'react'
 import {
-  ScrollText, Search, Filter, Download, ShieldCheck,
-  Clock, Eye, CheckCircle2, AlertTriangle, XCircle, FileSpreadsheet
+  ScrollText, Search, Download, ShieldCheck,
+  Clock, Eye, CheckCircle2, AlertTriangle, RefreshCw, AlertCircle
 } from 'lucide-react'
 import AdminStatCard from '../components/AdminStatCard'
 import AdminModal from '../components/AdminModal'
 import AdminButton from '../components/AdminButton'
 import AdminSelect from '../components/AdminSelect'
 import AdminTableActionMenu from '../components/AdminTableActionMenu'
-import { MOCK_AUDIT_LOGS, type AuditLogRecord } from '../services/mockDataService'
+import { adminApi, type AuditLogRecord } from '../services/adminApi'
+
+const CATEGORY_LABELS: Record<string, string> = {
+  auth: 'Authentication',
+  org: 'Organization Admin',
+  organization: 'Organization Lifecycle',
+  user: 'User Management',
+  customer: 'Customers',
+  invoice: 'Invoices',
+  payment: 'Payments',
+  allocation: 'Payment Allocations',
+  product: 'Products',
+  gst_rate: 'GST Rates',
+  export: 'Data Exports',
+  import: 'Data Imports',
+  reconciliation: 'Reconciliation',
+  reminder_job: 'Reminder Jobs',
+  reminder_schedule: 'Reminder Schedules',
+  reminder_step: 'Reminder Steps',
+  reminder_setup: 'Reminder Setup',
+  reminders: 'Reminder Controls',
+  policy: 'Reminder Policies',
+  template: 'Reminder Templates',
+  platform: 'Platform Settings',
+}
+
+const csvEscape = (value: unknown): string =>
+  `"${String(value ?? '').replace(/"/g, '""')}"`
+
+const formatTimestamp = (iso: string): string => {
+  const parsed = new Date(iso)
+  return Number.isNaN(parsed.getTime()) ? iso : parsed.toLocaleString()
+}
 
 export default function AuditLogs() {
-  const [logs, setLogs] = useState<AuditLogRecord[]>(MOCK_AUDIT_LOGS)
+  const [logs, setLogs] = useState<AuditLogRecord[]>([])
+  const [loading, setLoading] = useState(true)
+  const [isRefreshing, setIsRefreshing] = useState(false)
+  const [error, setError] = useState<string | null>(null)
   const [searchQuery, setSearchQuery] = useState('')
-  const [actionCategory, setActionCategory] = useState<'all' | 'auth' | 'invoice' | 'billing' | 'reminder' | 'support'>('all')
+  const [actionCategory, setActionCategory] = useState<string>('all')
   const [selectedLog, setSelectedLog] = useState<AuditLogRecord | null>(null)
   const [toastMsg, setToastMsg] = useState<string | null>(null)
 
+  const fetchLogs = useCallback(async (manual = false) => {
+    if (manual) {
+      setIsRefreshing(true)
+    } else {
+      setLoading(true)
+    }
+    setError(null)
+    try {
+      const data = await adminApi.getAuditLogs()
+      setLogs(Array.isArray(data) ? data : [])
+    } catch (err: any) {
+      setError(err?.message || 'Failed to load audit logs from the server.')
+    } finally {
+      setLoading(false)
+      setIsRefreshing(false)
+    }
+  }, [])
+
+  useEffect(() => {
+    fetchLogs()
+  }, [fetchLogs])
+
   const totalEvents = logs.length
   const authEvents = logs.filter((l) => l.action.startsWith('auth.')).length
-  const failedOrDenied = logs.filter((l) => l.result === 'denied' || l.result === 'failed').length
+  const failedLogins = logs.filter((l) => l.action === 'auth.login_failed').length
+
+  const categoryOptions = useMemo(() => {
+    const prefixes = Array.from(
+      new Set(logs.map((l) => l.action.split('.')[0]).filter(Boolean))
+    ).sort()
+    return [
+      { value: 'all', label: `All Action Categories (${totalEvents})` },
+      ...prefixes.map((prefix) => ({
+        value: prefix,
+        label: CATEGORY_LABELS[prefix] || prefix,
+      })),
+    ]
+  }, [logs, totalEvents])
 
   const filteredLogs = useMemo(() => {
     return logs.filter((l) => {
-      if (actionCategory !== 'all' && !l.action.startsWith(actionCategory)) return false
+      if (actionCategory !== 'all' && l.action.split('.')[0] !== actionCategory) return false
       if (!searchQuery.trim()) return true
       const q = searchQuery.toLowerCase().trim()
       return (
         l.actor.toLowerCase().includes(q) ||
         l.action.toLowerCase().includes(q) ||
         l.summary.toLowerCase().includes(q) ||
-        (l.targetOrg && l.targetOrg.toLowerCase().includes(q)) ||
-        l.requestId.toLowerCase().includes(q)
+        (l.organization && l.organization.toLowerCase().includes(q)) ||
+        l.entityType.toLowerCase().includes(q) ||
+        l.entityId.toLowerCase().includes(q)
       )
     })
   }, [logs, actionCategory, searchQuery])
@@ -39,36 +110,31 @@ export default function AuditLogs() {
   const handleExportCsv = () => {
     const headers = ['Request ID', 'Timestamp', 'Actor', 'Role', 'Action', 'Target Org', 'Result', 'Summary']
     const rows = filteredLogs.map((l) => [
-      l.requestId,
-      l.timestamp,
+      l.requestId || '-',
+      l.createdAt,
       l.actor,
-      l.actorRole,
+      '-',
       l.action,
-      l.targetOrg || 'System',
-      l.result,
-      `"${l.summary}"`,
+      l.organization || 'System',
+      '-',
+      l.summary,
     ])
-    const csvContent =
-      'data:text/csv;charset=utf-8,' + [headers.join(','), ...rows.map((e) => e.join(','))].join('\n')
-    const encodedUri = encodeURI(csvContent)
+    const csvContent = [
+      headers.map(csvEscape).join(','),
+      ...rows.map((row) => row.map(csvEscape).join(',')),
+    ].join('\n')
+    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' })
+    const url = URL.createObjectURL(blob)
     const link = document.createElement('a')
-    link.setAttribute('href', encodedUri)
+    link.setAttribute('href', url)
     link.setAttribute('download', `platform_audit_logs_${new Date().toISOString().slice(0, 10)}.csv`)
     document.body.appendChild(link)
     link.click()
     document.body.removeChild(link)
+    URL.revokeObjectURL(url)
     setToastMsg('Audit log report generated and downloaded as CSV.')
     setTimeout(() => setToastMsg(null), 4000)
   }
-
-  const categoryOptions = [
-    { value: 'all' as const, label: `All Action Categories (${totalEvents})` },
-    { value: 'auth' as const, label: 'Authentication & MFA' },
-    { value: 'billing' as const, label: 'Billing & Subscriptions' },
-    { value: 'invoice' as const, label: 'Invoice Operations' },
-    { value: 'reminder' as const, label: 'Reminder Dispatch' },
-    { value: 'support' as const, label: 'Support Ticket Sessions' },
-  ]
 
   return (
     <div className="admin-page-container">
@@ -77,15 +143,26 @@ export default function AuditLogs() {
         <div>
           <h2 className="admin-page-heading">Platform Audit Trail</h2>
           <p className="admin-page-subheading">
-            Immutable, cryptographically verifiable log of all administrative actions, authentication attempts, and tenant modifications.
+            Chronological log of recorded administrative actions, authentication events, and tenant operations.
           </p>
         </div>
         <div className="admin-page-actions">
+          <AdminButton
+            variant="outline"
+            size="md"
+            icon={<RefreshCw size={14} className={isRefreshing ? 'spin' : ''} />}
+            onClick={() => fetchLogs(true)}
+            loading={isRefreshing}
+            tooltip="Refresh audit logs from server"
+          >
+            Refresh
+          </AdminButton>
           <AdminButton
             variant="primary"
             size="md"
             icon={<Download size={14} />}
             onClick={handleExportCsv}
+            disabled={filteredLogs.length === 0}
             tooltip="Download filtered audit logs as CSV"
           >
             Export Audit Trail (CSV)
@@ -100,32 +177,44 @@ export default function AuditLogs() {
         </div>
       )}
 
+      {error && (
+        <div className="admin-alert admin-alert-danger" style={{ justifyContent: 'space-between' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <AlertCircle size={16} className="text-danger" />
+            <span>{error}</span>
+          </div>
+          <AdminButton variant="ghost" size="sm" onClick={() => fetchLogs(true)}>
+            Retry
+          </AdminButton>
+        </div>
+      )}
+
       {/* KPI Cards */}
       <div className="admin-stat-cards-grid">
         <AdminStatCard
           label="Total Logged Activities"
-          value={totalEvents}
+          value={loading ? '...' : totalEvents}
           icon={<ScrollText size={20} />}
-          description="Security trail entries"
+          description="Security trail entries (latest 500)"
         />
         <AdminStatCard
           label="Authentication Events"
-          value={authEvents}
+          value={loading ? '...' : authEvents}
           icon={<ShieldCheck size={20} className="text-info" />}
-          description="Signins, MFA, password updates"
+          description="Logins, registrations, logouts"
         />
         <AdminStatCard
-          label="Denied / Failed Actions"
-          value={failedOrDenied}
-          changeType={failedOrDenied > 0 ? 'negative' : 'positive'}
+          label="Failed Logins"
+          value={loading ? '...' : failedLogins}
+          changeType={failedLogins > 0 ? 'negative' : 'positive'}
           icon={<AlertTriangle size={20} className="text-danger" />}
-          description="Security alerts and rejected ops"
+          description="Failed sign-in attempts (auth.login_failed)"
         />
         <AdminStatCard
           label="Log Retention Period"
-          value="365 Days"
+          value="Not implemented"
           icon={<Clock size={20} className="text-muted" />}
-          description="Encrypted compliance storage"
+          description="No automated retention policy in backend"
         />
       </div>
 
@@ -137,7 +226,7 @@ export default function AuditLogs() {
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search by actor, action, request ID, or summary..."
+            placeholder="Search by actor, action, organization, entity, or summary..."
             className="admin-search-input-field"
           />
           {searchQuery && (
@@ -153,7 +242,7 @@ export default function AuditLogs() {
         </div>
 
         <div className="admin-filter-controls-row">
-          <AdminSelect<'all' | 'auth' | 'invoice' | 'billing' | 'reminder' | 'support'>
+          <AdminSelect<string>
             value={actionCategory}
             onChange={(val) => setActionCategory(val)}
             options={categoryOptions}
@@ -193,56 +282,58 @@ export default function AuditLogs() {
               </tr>
             </thead>
             <tbody>
-              {filteredLogs.map((log) => (
-                <tr
-                  key={log.id}
-                  className="admin-table-clickable-row"
-                  onClick={() => setSelectedLog(log)}
-                >
-                  <td className="text-muted font-mono text-xs">{log.timestamp}</td>
-                  <td>
-                    <div className="font-semibold">{log.actor}</div>
-                    <div className="text-muted text-xs">{log.actorRole}</div>
-                  </td>
-                  <td>
-                    <span
-                      className="font-mono text-xs font-semibold"
-                      style={{ background: '#f1f5f9', padding: '0.15rem 0.4rem', borderRadius: '4px' }}
-                    >
-                      {log.action}
-                    </span>
-                  </td>
-                  <td>{log.targetOrg || <span className="text-muted">Global / System</span>}</td>
-                  <td>
-                    <span
-                      className={`admin-badge ${
-                        log.result === 'success'
-                          ? 'admin-badge-active'
-                          : log.result === 'denied'
-                          ? 'admin-badge-pastDue'
-                          : 'admin-badge-trial'
-                      }`}
-                    >
-                      {log.result.toUpperCase()}
-                    </span>
-                  </td>
-                  <td className="font-mono text-xs text-muted">{log.requestId}</td>
-                  <td className="text-sm">{log.summary}</td>
-                  <td style={{ textAlign: 'right' }}>
-                    <AdminTableActionMenu
-                      primaryAction={{
-                        id: 'view',
-                        label: 'View Details',
-                        icon: <Eye size={14} />,
-                        onClick: () => setSelectedLog(log),
-                        variant: 'ghost',
-                        tooltip: 'Inspect complete audit record and payload metadata',
-                        showLabel: false,
-                      }}
-                    />
+              {loading && logs.length === 0 ? (
+                <tr>
+                  <td colSpan={8} className="text-muted" style={{ textAlign: 'center', padding: '2rem' }}>
+                    Loading audit logs...
                   </td>
                 </tr>
-              ))}
+              ) : filteredLogs.length === 0 ? (
+                <tr>
+                  <td colSpan={8} className="text-muted" style={{ textAlign: 'center', padding: '2rem' }}>
+                    {error ? 'Unable to display audit logs.' : 'No audit log entries match your current filters.'}
+                  </td>
+                </tr>
+              ) : (
+                filteredLogs.map((log) => (
+                  <tr
+                    key={log.id}
+                    className="admin-table-clickable-row"
+                    onClick={() => setSelectedLog(log)}
+                  >
+                    <td className="text-muted font-mono text-xs">{formatTimestamp(log.createdAt)}</td>
+                    <td>
+                      <div className="font-semibold">{log.actor}</div>
+                      <div className="text-muted text-xs">-</div>
+                    </td>
+                    <td>
+                      <span
+                        className="font-mono text-xs font-semibold"
+                        style={{ background: '#f1f5f9', padding: '0.15rem 0.4rem', borderRadius: '4px' }}
+                      >
+                        {log.action}
+                      </span>
+                    </td>
+                    <td>{log.organization || <span className="text-muted">Global / System</span>}</td>
+                    <td className="text-muted">-</td>
+                    <td className="font-mono text-xs text-muted">{log.requestId || '-'}</td>
+                    <td className="text-sm">{log.summary}</td>
+                    <td style={{ textAlign: 'right' }}>
+                      <AdminTableActionMenu
+                        primaryAction={{
+                          id: 'view',
+                          label: 'View Details',
+                          icon: <Eye size={14} />,
+                          onClick: () => setSelectedLog(log),
+                          variant: 'ghost',
+                          tooltip: 'Inspect complete audit record and payload metadata',
+                          showLabel: false,
+                        }}
+                      />
+                    </td>
+                  </tr>
+                ))
+              )}
             </tbody>
           </table>
         </div>
@@ -254,12 +345,12 @@ export default function AuditLogs() {
           isOpen={true}
           onClose={() => setSelectedLog(null)}
           title={`Audit Event — ${selectedLog.action}`}
-          subtitle={`Request ID: ${selectedLog.requestId}`}
+          subtitle={`Request ID: ${selectedLog.requestId || '-'}`}
         >
           <div className="admin-info-definition-list">
             <div className="admin-info-item">
               <span className="info-label">Actor</span>
-              <span className="info-value">{selectedLog.actor} ({selectedLog.actorRole})</span>
+              <span className="info-value">{selectedLog.actor} (-)</span>
             </div>
             <div className="admin-info-item">
               <span className="info-label">Action Identifier</span>
@@ -267,25 +358,19 @@ export default function AuditLogs() {
             </div>
             <div className="admin-info-item">
               <span className="info-label">Result</span>
-              <span
-                className={`admin-badge ${
-                  selectedLog.result === 'success' ? 'admin-badge-active' : 'admin-badge-pastDue'
-                }`}
-              >
-                {selectedLog.result.toUpperCase()}
-              </span>
+              <span className="info-value">-</span>
             </div>
             <div className="admin-info-item">
-              <span className="info-label">Timestamp (UTC/IST)</span>
-              <span className="info-value">{selectedLog.timestamp}</span>
+              <span className="info-label">Timestamp</span>
+              <span className="info-value">{formatTimestamp(selectedLog.createdAt)}</span>
             </div>
             <div className="admin-info-item">
               <span className="info-label">Target Organization</span>
-              <span className="info-value">{selectedLog.targetOrg || 'Global / Platform'}</span>
+              <span className="info-value">{selectedLog.organization || 'Global / Platform'}</span>
             </div>
             <div className="admin-info-item">
               <span className="info-label">Entity Ref</span>
-              <span className="info-value font-mono">{selectedLog.entityType}: {selectedLog.entityId}</span>
+              <span className="info-value font-mono">{selectedLog.entityType}: {selectedLog.entityId || '-'}</span>
             </div>
             <div className="admin-info-item" style={{ flexDirection: 'column', alignItems: 'flex-start', gap: '0.4rem' }}>
               <span className="info-label">Operational Event Summary</span>

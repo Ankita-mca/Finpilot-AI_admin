@@ -683,6 +683,7 @@ def audit_log_admin(request):
             "entityType": l.entity_type,
             "entityId": l.entity_id,
             "summary": l.summary,
+            "requestId": l.request_id,
             "createdAt": l.created_at.isoformat(),
         }
         for l in qs
